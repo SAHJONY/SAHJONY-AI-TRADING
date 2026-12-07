@@ -5,7 +5,7 @@
     {
       "provider": "neutral",
       "score": 30.1,
-      "observations": 80408,
+      "observations": 80447,
       "net_return": 0.0,
       "annualized_sharpe": 0.0,
       "max_drawdown": 0.0,
@@ -23,15 +23,15 @@
     },
     {
       "provider": "gemini",
-      "score": 19.04,
-      "observations": 4118,
-      "net_return": -0.01355816,
-      "annualized_sharpe": -0.0771,
+      "score": 19.05,
+      "observations": 4131,
+      "net_return": -0.01329581,
+      "annualized_sharpe": -0.0754,
       "max_drawdown": 0.051052,
-      "hit_rate": 0.3196,
-      "calibration_error": 0.4491,
+      "hit_rate": 0.3193,
+      "calibration_error": 0.449,
       "average_turnover_cost_bps": 1.0,
-      "average_latency_ms": 7591.78,
+      "average_latency_ms": 7589.88,
       "schema_valid_rate": 1.0,
       "fallback_rate": 0.0,
       "promotion_eligible": false,
@@ -43,16 +43,16 @@
     {
       "provider": "consensus",
       "score": 0.0,
-      "observations": 80408,
-      "net_return": -0.31669851,
-      "annualized_sharpe": -0.1856,
+      "observations": 80447,
+      "net_return": -0.31651679,
+      "annualized_sharpe": -0.1854,
       "max_drawdown": 0.329884,
-      "hit_rate": 0.1078,
+      "hit_rate": 0.1077,
       "calibration_error": 0.4838,
       "average_turnover_cost_bps": 1.0,
-      "average_latency_ms": 3657.16,
+      "average_latency_ms": 3656.52,
       "schema_valid_rate": 1.0,
-      "fallback_rate": 0.2952,
+      "fallback_rate": 0.295,
       "promotion_eligible": false,
       "blockers": [
         "shadow drawdown exceeds threshold",
@@ -141,41 +141,46 @@
   ],
   "recommended_provider": null,
   "promotion_policy": "manual approval required; shadow evidence cannot arm live trading",
-  "observations": 270882,
+  "observations": 271012,
   "source": "/home/runner/work/SAHJONY-AI-TRADING/SAHJONY-AI-TRADING/data/ai_shadow_observations.jsonl",
   "leaders": {
-    "today": null,
+    "today": {
+      "provider": "gemini",
+      "score": 55.51,
+      "sharpe": 3.1502,
+      "observations": 13
+    },
     "week": {
       "provider": "gemini",
-      "score": 26.57,
-      "sharpe": 0.3159,
-      "observations": 286
+      "score": 26.66,
+      "sharpe": 0.3271,
+      "observations": 299
     },
     "month": {
       "provider": "gemini",
-      "score": 18.51,
-      "sharpe": -0.3868,
-      "observations": 1677
+      "score": 18.54,
+      "sharpe": -0.3814,
+      "observations": 1690
     },
     "market_regime": {
       "provider": "gemini",
-      "score": 19.04,
-      "sharpe": -0.0771,
-      "observations": 4118,
+      "score": 19.05,
+      "sharpe": -0.0754,
+      "observations": 4131,
       "regime": "normal"
     },
     "crypto": {
       "provider": "gemini",
-      "score": 19.04,
-      "sharpe": -0.0771,
-      "observations": 4118
+      "score": 19.05,
+      "sharpe": -0.0754,
+      "observations": 4131
     },
     "equity": null,
     "options": null
   },
   "pipeline": "autonomous-learning",
-  "last_cycle": 6961,
+  "last_cycle": 6964,
   "resolved_this_cycle": 39,
   "pending_symbols": 13,
-  "archive_record": "/home/runner/work/SAHJONY-AI-TRADING/SAHJONY-AI-TRADING/data/shadow/2026/December/000232.json"
+  "archive_record": "/home/runner/work/SAHJONY-AI-TRADING/SAHJONY-AI-TRADING/data/shadow/2026/December/000235.json"
 }
