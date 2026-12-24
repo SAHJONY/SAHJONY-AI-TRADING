@@ -6,12 +6,12 @@
   "benchmark": {
     "symbol": "BTC-USD",
     "start_price": 64337.05,
-    "last_price": 47021.77,
-    "return_pct": -26.913,
-    "alpha_pct": 26.913
+    "last_price": 47671.96,
+    "return_pct": -25.903,
+    "alpha_pct": 25.903
   },
-  "ts": "2026-12-24T03:27:22.605652+00:00",
-  "cycle": 7782,
+  "ts": "2026-12-24T07:12:33.779950+00:00",
+  "cycle": 7785,
   "strategy_ranking": [
     {
       "name": "Momentum",
@@ -30,7 +30,7 @@
       "key": "ai_consensus",
       "stage": "shadow",
       "score": 0.0,
-      "observations": 91081,
+      "observations": 91120,
       "win_rate": 0.129,
       "evidence": "ai-shadow",
       "live_eligible": false,
@@ -129,7 +129,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:38:01.624897+00:00",
-        "updated_at": "2026-12-24T03:27:22.554979+00:00"
+        "updated_at": "2026-12-24T07:12:33.731129+00:00"
       },
       {
         "key": "spread",
@@ -139,7 +139,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:38:01.623113+00:00",
-        "updated_at": "2026-12-24T03:27:22.555052+00:00"
+        "updated_at": "2026-12-24T07:12:33.731188+00:00"
       },
       {
         "key": "institutional_research",
@@ -149,7 +149,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:36:25.948812+00:00",
-        "updated_at": "2026-12-24T03:26:49.505366+00:00"
+        "updated_at": "2026-12-24T07:12:06.754524+00:00"
       },
       {
         "key": "mean_reversion",
@@ -159,7 +159,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:38:01.622615+00:00",
-        "updated_at": "2026-12-24T03:27:22.555030+00:00"
+        "updated_at": "2026-12-24T07:12:33.731171+00:00"
       },
       {
         "key": "daytrade",
@@ -169,7 +169,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:38:01.621297+00:00",
-        "updated_at": "2026-12-24T03:27:22.554837+00:00"
+        "updated_at": "2026-12-24T07:12:33.730957+00:00"
       },
       {
         "key": "pairs",
@@ -179,7 +179,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:38:01.622116+00:00",
-        "updated_at": "2026-12-24T03:27:22.555007+00:00"
+        "updated_at": "2026-12-24T07:12:33.731152+00:00"
       },
       {
         "key": "regime_momentum",
@@ -189,7 +189,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:38:01.624374+00:00",
-        "updated_at": "2026-12-24T03:27:22.555116+00:00"
+        "updated_at": "2026-12-24T07:12:33.731240+00:00"
       },
       {
         "key": "volatility_breakout",
@@ -199,7 +199,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:38:01.623965+00:00",
-        "updated_at": "2026-12-24T03:27:22.555095+00:00"
+        "updated_at": "2026-12-24T07:12:33.731222+00:00"
       },
       {
         "key": "wheel",
@@ -209,7 +209,7 @@
         "evidence": {},
         "approvals": {},
         "created_at": "2026-07-31T07:38:01.623545+00:00",
-        "updated_at": "2026-12-24T03:27:22.555073+00:00"
+        "updated_at": "2026-12-24T07:12:33.731205+00:00"
       }
     ],
     "audit": [],
@@ -261,9 +261,9 @@
       "score": 75.0,
       "nodes": 15
     },
-    "model_accuracy": 0.3159,
+    "model_accuracy": 0.3158,
     "learning_progress": 1.0,
-    "observation_count": 313886,
+    "observation_count": 314042,
     "training_coverage": 0.7667,
     "promotion_ready": false,
     "overall_intelligence": 63.23,
@@ -312,7 +312,7 @@
     "cadence": {
       "degraded": false,
       "reason": "",
-      "gap_min": 10.8,
+      "gap_min": 10.2,
       "expected_min": 5,
       "tolerance_min": 90.0
     },
@@ -375,9 +375,13 @@
       "agent": "hermes",
       "goal": "Beat buy-and-hold (positive alpha vs BTC) while keeping max drawdown under 15% and never risking the mandate on a single trade \u2014 capital preservation first. Near-term: prove a sustained, fee-aware, positive out-of-sample edge on the paper trainer over ~90 days before scaling any live capital; grow the live account only on demonstrated alpha.",
       "used": true,
-      "data_ok_pct": 1.0,
+      "data_ok_pct": 0.923,
       "quarantined": [],
-      "issues": {},
+      "issues": {
+        "ADA/USD": [
+          "short history"
+        ]
+      },
       "hit_rates": {
         "BTC/USD": 0.528,
         "ETH/USD": 0.42,
@@ -388,9 +392,9 @@
         "ADA/USD": 0.547,
         "AVAX/USD": 0.41,
         "LINK/USD": 0.53,
-        "BCH/USD": 0.531,
+        "BCH/USD": 0.515,
         "UNI/USD": 0.461,
-        "XLM/USD": 0.536,
+        "XLM/USD": 0.52,
         "ETC/USD": 0.465
       },
       "strategy_weights": {
@@ -435,189 +439,189 @@
     {
       "symbol": "BTC/USD",
       "scores": {
-        "buffett": 0.328,
+        "buffett": 0.322,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.752,
-        "quant": -0.545
+        "growth": -0.734,
+        "quant": -0.632
       },
-      "gate": 0.23,
-      "composite": -0.31,
-      "tilt": -0.0071,
+      "gate": 0.252,
+      "composite": -0.329,
+      "tilt": -0.0083,
       "rationale": {
-        "buffett": "+31.3% vs 200d mean, vol 39%",
-        "munger": "-17.6% vs 50d trend, 5d move -0.0%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -35.6%, -45.7% off the high",
-        "quant": "z +0.38, 20/50 trend -18.7%",
-        "risk_gate": "drawdown -45.7%, vol 39% \u2192 gate 0.23"
+        "buffett": "+30.4% vs 200d mean, vol 39%",
+        "munger": "-16.5% vs 50d trend, 5d move +1.3%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -34.7%, -44.9% off the high",
+        "quant": "z +0.75, 20/50 trend -18.7%",
+        "risk_gate": "drawdown -44.9%, vol 39% \u2192 gate 0.25"
       }
     },
     {
       "symbol": "ETH/USD",
       "scores": {
-        "buffett": 0.17,
+        "buffett": 0.164,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.73,
-        "quant": -0.627
+        "growth": -0.719,
+        "quant": -0.658
       },
-      "gate": 0.253,
-      "composite": -0.361,
-      "tilt": -0.0091,
+      "gate": 0.267,
+      "composite": -0.367,
+      "tilt": -0.0098,
       "rationale": {
-        "buffett": "+24.9% vs 200d mean, vol 47%",
-        "munger": "-8.7% vs 50d trend, 5d move -2.2%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -34.3%, -44.9% off the high",
-        "quant": "z +1.05, 20/50 trend -12.8%",
-        "risk_gate": "drawdown -44.9%, vol 47% \u2192 gate 0.25"
+        "buffett": "+24.3% vs 200d mean, vol 47%",
+        "munger": "-8.0% vs 50d trend, 5d move -1.4%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -33.7%, -44.4% off the high",
+        "quant": "z +1.22, 20/50 trend -12.8%",
+        "risk_gate": "drawdown -44.4%, vol 47% \u2192 gate 0.27"
       }
     },
     {
       "symbol": "SOL/USD",
       "scores": {
-        "buffett": 0.169,
+        "buffett": 0.164,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.788,
-        "quant": -0.509
+        "growth": -0.782,
+        "quant": -0.573
       },
-      "gate": 0.049,
-      "composite": -0.343,
-      "tilt": -0.0017,
+      "gate": 0.064,
+      "composite": -0.359,
+      "tilt": -0.0023,
       "rationale": {
-        "buffett": "+30.6% vs 200d mean, vol 50%",
-        "munger": "-13.7% vs 50d trend, 5d move -2.2%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -32.7%, -51.7% off the high",
-        "quant": "z +0.38, 20/50 trend -14.8%",
-        "risk_gate": "drawdown -51.7%, vol 50% \u2192 gate 0.05"
+        "buffett": "+29.9% vs 200d mean, vol 50%",
+        "munger": "-12.8% vs 50d trend, 5d move -1.1%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -32.0%, -51.2% off the high",
+        "quant": "z +0.66, 20/50 trend -14.8%",
+        "risk_gate": "drawdown -51.2%, vol 50% \u2192 gate 0.06"
       }
     },
     {
       "symbol": "LTC/USD",
       "scores": {
-        "buffett": 0.03,
+        "buffett": 0.02,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.429,
-        "quant": -0.478
+        "growth": -0.411,
+        "quant": -0.496
       },
-      "gate": 0.339,
-      "composite": -0.294,
-      "tilt": -0.01,
+      "gate": 0.352,
+      "composite": -0.297,
+      "tilt": -0.0105,
       "rationale": {
-        "buffett": "+14.8% vs 200d mean, vol 47%",
-        "munger": "-1.5% vs 50d trend, 5d move -4.0%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -12.0%, -42.0% off the high",
-        "quant": "z +0.84, 20/50 trend -7.9%",
-        "risk_gate": "drawdown -42.0%, vol 47% \u2192 gate 0.34"
+        "buffett": "+14.1% vs 200d mean, vol 47%",
+        "munger": "-0.7% vs 50d trend, 5d move -3.3%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -11.3%, -41.6% off the high",
+        "quant": "z +0.93, 20/50 trend -7.9%",
+        "risk_gate": "drawdown -41.6%, vol 47% \u2192 gate 0.35"
       }
     },
     {
       "symbol": "XRP/USD",
       "scores": {
-        "buffett": 0.186,
+        "buffett": 0.18,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.837,
-        "quant": -0.457
+        "growth": -0.831,
+        "quant": -0.574
       },
-      "gate": 0.079,
-      "composite": -0.336,
-      "tilt": -0.0027,
+      "gate": 0.099,
+      "composite": -0.365,
+      "tilt": -0.0036,
       "rationale": {
-        "buffett": "+33.0% vs 200d mean, vol 49%",
-        "munger": "-13.5% vs 50d trend, 5d move -2.2%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -38.9%, -50.7% off the high",
-        "quant": "z +0.22, 20/50 trend -14.0%",
-        "risk_gate": "drawdown -50.7%, vol 49% \u2192 gate 0.08"
+        "buffett": "+32.1% vs 200d mean, vol 49%",
+        "munger": "-12.3% vs 50d trend, 5d move -0.9%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -38.0%, -50.0% off the high",
+        "quant": "z +0.71, 20/50 trend -14.0%",
+        "risk_gate": "drawdown -50.0%, vol 49% \u2192 gate 0.10"
       }
     },
     {
       "symbol": "DOGE/USD",
       "scores": {
-        "buffett": 0.148,
+        "buffett": 0.147,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.832,
-        "quant": -0.64
+        "growth": -0.831,
+        "quant": -0.647
       },
       "gate": 0.0,
-      "composite": -0.389,
+      "composite": -0.391,
       "tilt": -0.0,
       "rationale": {
-        "buffett": "+32.9% vs 200d mean, vol 52%",
-        "munger": "-10.0% vs 50d trend, 5d move -0.6%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -38.1%, -56.8% off the high",
-        "quant": "z +1.04, 20/50 trend -13.8%",
+        "buffett": "+32.7% vs 200d mean, vol 52%",
+        "munger": "-9.8% vs 50d trend, 5d move -0.5%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -38.0%, -56.8% off the high",
+        "quant": "z +1.08, 20/50 trend -13.8%",
         "risk_gate": "drawdown -56.8%, vol 52% \u2192 gate 0.00"
       }
     },
     {
       "symbol": "ADA/USD",
       "scores": {
-        "buffett": 0.023,
+        "buffett": 0.45,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.815,
-        "quant": -0.434
+        "growth": 0.35,
+        "quant": 0.0
       },
-      "gate": 0.0,
-      "composite": -0.362,
-      "tilt": -0.0,
+      "gate": 1.0,
+      "composite": 0.074,
+      "tilt": 0.0074,
       "rationale": {
-        "buffett": "+30.6% vs 200d mean, vol 59%",
-        "munger": "-11.4% vs 50d trend, 5d move -4.5%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -35.9%, -54.8% off the high",
-        "quant": "z +0.24, 20/50 trend -12.1%",
-        "risk_gate": "drawdown -54.8%, vol 59% \u2192 gate 0.00"
+        "buffett": "+0.0% vs 200d mean, vol 0%",
+        "munger": "+0.0% vs 50d trend, 5d move +0.0%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m +0.0%, +0.0% off the high",
+        "quant": "insufficient history",
+        "risk_gate": "drawdown +0.0%, vol 0% \u2192 gate 1.00"
       }
     },
     {
       "symbol": "AVAX/USD",
       "scores": {
-        "buffett": -0.032,
+        "buffett": -0.035,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.65,
-        "quant": -0.505
+        "growth": -0.644,
+        "quant": -0.533
       },
       "gate": 0.0,
-      "composite": -0.359,
+      "composite": -0.365,
       "tilt": -0.0,
       "rationale": {
-        "buffett": "+22.4% vs 200d mean, vol 58%",
-        "munger": "-11.5% vs 50d trend, 5d move -5.0%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -20.2%, -49.8% off the high",
-        "quant": "z +0.48, 20/50 trend -12.8%",
-        "risk_gate": "drawdown -49.8%, vol 58% \u2192 gate 0.00"
+        "buffett": "+22.1% vs 200d mean, vol 58%",
+        "munger": "-11.1% vs 50d trend, 5d move -4.7%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -19.9%, -49.6% off the high",
+        "quant": "z +0.60, 20/50 trend -12.8%",
+        "risk_gate": "drawdown -49.6%, vol 58% \u2192 gate 0.00"
       }
     },
     {
       "symbol": "LINK/USD",
       "scores": {
-        "buffett": 0.049,
+        "buffett": 0.048,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.735,
-        "quant": -0.624
+        "growth": -0.733,
+        "quant": -0.627
       },
-      "gate": 0.073,
-      "composite": -0.387,
-      "tilt": -0.0028,
+      "gate": 0.074,
+      "composite": -0.388,
+      "tilt": -0.0029,
       "rationale": {
         "buffett": "+21.4% vs 200d mean, vol 52%",
-        "munger": "-9.9% vs 50d trend, 5d move -2.0%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -27.5%, -49.8% off the high",
-        "quant": "z +0.98, 20/50 trend -13.6%",
+        "munger": "-9.8% vs 50d trend, 5d move -1.8%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -27.4%, -49.8% off the high",
+        "quant": "z +0.99, 20/50 trend -13.6%",
         "risk_gate": "drawdown -49.8%, vol 52% \u2192 gate 0.07"
       }
     },
@@ -627,61 +631,61 @@
         "buffett": -0.062,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.621,
-        "quant": -0.392
+        "growth": -0.622,
+        "quant": -0.396
       },
       "gate": 0.0,
-      "composite": -0.331,
+      "composite": -0.332,
       "tilt": -0.0,
       "rationale": {
-        "buffett": "+22.0% vs 200d mean, vol 68%",
-        "munger": "-9.4% vs 50d trend, 5d move -0.5%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -17.7%, -60.7% off the high",
-        "quant": "z +0.23, 20/50 trend -10.1%",
+        "buffett": "+21.9% vs 200d mean, vol 68%",
+        "munger": "-9.3% vs 50d trend, 5d move -0.6%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -17.8%, -60.7% off the high",
+        "quant": "z +0.25, 20/50 trend -10.1%",
         "risk_gate": "drawdown -60.7%, vol 68% \u2192 gate 0.00"
       }
     },
     {
       "symbol": "UNI/USD",
       "scores": {
-        "buffett": -0.152,
+        "buffett": -0.164,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.093,
-        "quant": -0.712
+        "growth": -0.079,
+        "quant": -0.73
       },
       "gate": 0.0,
-      "composite": -0.325,
+      "composite": -0.33,
       "tilt": -0.0,
       "rationale": {
-        "buffett": "+15.1% vs 200d mean, vol 76%",
-        "munger": "-8.7% vs 50d trend, 5d move -3.6%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m +16.7%, -57.0% off the high",
-        "quant": "z +1.29, 20/50 trend -15.9%",
-        "risk_gate": "drawdown -57.0%, vol 76% \u2192 gate 0.00"
+        "buffett": "+14.4% vs 200d mean, vol 76%",
+        "munger": "-8.0% vs 50d trend, 5d move -2.7%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m +17.8%, -56.7% off the high",
+        "quant": "z +1.41, 20/50 trend -15.9%",
+        "risk_gate": "drawdown -56.7%, vol 76% \u2192 gate 0.00"
       }
     },
     {
       "symbol": "XLM/USD",
       "scores": {
-        "buffett": 0.029,
+        "buffett": 0.024,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.824,
-        "quant": 0.006
+        "growth": -0.817,
+        "quant": -0.079
       },
       "gate": 0.0,
-      "composite": -0.252,
+      "composite": -0.273,
       "tilt": -0.0,
       "rationale": {
-        "buffett": "+33.5% vs 200d mean, vol 67%",
-        "munger": "-10.5% vs 50d trend, 5d move -5.4%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -37.1%, -56.0% off the high",
-        "quant": "z -1.18, 20/50 trend -7.2%",
-        "risk_gate": "drawdown -56.0%, vol 67% \u2192 gate 0.00"
+        "buffett": "+32.5% vs 200d mean, vol 67%",
+        "munger": "-9.2% vs 50d trend, 5d move -4.0%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -36.1%, -55.3% off the high",
+        "quant": "z -0.75, 20/50 trend -7.2%",
+        "risk_gate": "drawdown -55.3%, vol 67% \u2192 gate 0.00"
       }
     },
     {
@@ -690,17 +694,17 @@
         "buffett": 0.104,
         "munger": 0.3,
         "macro": -0.995,
-        "growth": -0.754,
+        "growth": -0.756,
         "quant": -0.637
       },
-      "gate": 0.035,
-      "composite": -0.382,
+      "gate": 0.034,
+      "composite": -0.383,
       "tilt": -0.0013,
       "rationale": {
-        "buffett": "+29.2% vs 200d mean, vol 53%",
-        "munger": "-10.3% vs 50d trend, 5d move -1.7%",
-        "macro": "benchmark 50/200 spread -16.7% (risk-off)",
-        "growth": "6m -29.1%, -50.5% off the high",
+        "buffett": "+29.3% vs 200d mean, vol 53%",
+        "munger": "-10.3% vs 50d trend, 5d move -2.0%",
+        "macro": "benchmark 50/200 spread -16.6% (risk-off)",
+        "growth": "6m -29.3%, -50.5% off the high",
         "quant": "z +1.02, 20/50 trend -13.9%",
         "risk_gate": "drawdown -50.5%, vol 53% \u2192 gate 0.03"
       }
@@ -716,7 +720,7 @@
       "confidence": 0.0,
       "rationale": "no usable price history for 13 ticker(s) (13 feed failures)",
       "inputs": [],
-      "ts": "2026-12-24T03:25:30.625381+00:00",
+      "ts": "2026-12-24T07:11:00.964685+00:00",
       "abstain_reason": "no usable price history for 13 ticker(s) (13 feed failures)",
       "details": {}
     },
@@ -731,17 +735,17 @@
       "inputs": [
         "intel.top_traders.load_payload"
       ],
-      "ts": "2026-12-24T03:25:30.627826+00:00",
+      "ts": "2026-12-24T07:11:00.967661+00:00",
       "abstain_reason": null,
       "details": {
         "alert_count": 0,
         "summary": {
           "available": true,
-          "ts": "2026-12-24T03:18:57.498548+00:00",
+          "ts": "2026-12-24T07:04:38.517927+00:00",
           "trader_count": 20,
           "top_trader": {
             "alias": "0xa822\u2026d748",
-            "pnl": 199478495.916794
+            "pnl": 315225543.267363
           },
           "copy_signal": {
             "label": "INTELLIGENCE ONLY \u2014 not auto-copying",
@@ -750,7 +754,7 @@
               "ETH": 0.0
             },
             "net_bias": "short",
-            "ts": "2026-12-24T03:18:51.053314+00:00"
+            "ts": "2026-12-24T07:04:32.661847+00:00"
           },
           "whale_alert_count": 0,
           "funds_tracked": 5,
@@ -766,34 +770,21 @@
     {
       "name": "Sentiment Analyst",
       "role": "Article-count buzz proxy (NOT true sentiment)",
-      "status": "active",
-      "finding": "Article-count buzz (volume, NOT directional sentiment) from the GDELT doc API: ETH 20 article(s); SOL 20 article(s). Dropped: BTC (ReadTimeout), LTC (HTTPError), XRP (HTTPError), DOGE (ReadTimeout). A high article count means news volume, not bullishness \u2014 this agent takes no directional stance on buzz alone.",
+      "status": "abstained",
+      "finding": "Sentiment Analyst abstained this cycle: GDELT feed unreachable for all coins: BTC (ReadTimeout), ETH (HTTPError), SOL (ReadTimeout), LTC (ReadTimeout), XRP (ReadTimeout), DOGE (HTTPError). No numbers were estimated in place of the missing data.",
       "conviction_delta": 0.0,
-      "confidence": 0.5,
-      "rationale": "buzz counts={'ETH': 20, 'SOL': 20}",
-      "inputs": [
-        "GDELT doc API (api.gdeltproject.org, keyless)"
-      ],
-      "ts": "2026-12-24T03:26:48.832405+00:00",
-      "abstain_reason": null,
-      "details": {
-        "article_counts": {
-          "ETH": 20,
-          "SOL": 20
-        },
-        "failed": [
-          "BTC (ReadTimeout)",
-          "LTC (HTTPError)",
-          "XRP (HTTPError)",
-          "DOGE (ReadTimeout)"
-        ]
-      }
+      "confidence": 0.0,
+      "rationale": "GDELT feed unreachable for all coins: BTC (ReadTimeout), ETH (HTTPError), SOL (ReadTimeout), LTC (ReadTimeout), XRP (ReadTimeout), DOGE (HTTPError)",
+      "inputs": [],
+      "ts": "2026-12-24T07:12:05.881270+00:00",
+      "abstain_reason": "GDELT feed unreachable for all coins: BTC (ReadTimeout), ETH (HTTPError), SOL (ReadTimeout), LTC (ReadTimeout), XRP (ReadTimeout), DOGE (HTTPError)",
+      "details": {}
     },
     {
       "name": "Macro Analyst",
       "role": "Crypto macro: BTC dominance, funding, fear/greed",
       "status": "active",
-      "finding": "Crypto macro read \u2014 BTC dominance 53.7%; avg funding -0.0026%/h (~-23%/yr); fear/greed 13 (Extreme Fear). Net tilt +0.12 (contrarian lean on extremes only). Context for the dashboard, not a position signal.",
+      "finding": "Crypto macro read \u2014 BTC dominance 53.9%; avg funding -0.0025%/h (~-22%/yr); fear/greed 13 (Extreme Fear). Net tilt +0.12 (contrarian lean on extremes only). Context for the dashboard, not a position signal.",
       "conviction_delta": 0.12,
       "confidence": 0.55,
       "rationale": "sources=3/3 ok; tilt +0.12",
@@ -802,11 +793,11 @@
         "Hyperliquid funding",
         "fear/greed index"
       ],
-      "ts": "2026-12-24T03:26:49.460434+00:00",
+      "ts": "2026-12-24T07:12:06.713064+00:00",
       "abstain_reason": null,
       "details": {
-        "btc_dominance": 53.71720631551354,
-        "funding_per_hour": -2.648760340425532e-05,
+        "btc_dominance": 53.9110911001914,
+        "funding_per_hour": -2.465996978723404e-05,
         "fear_greed": 13.0,
         "dropped": []
       }
@@ -826,7 +817,7 @@
         "cfg.max_total_deployed_pct",
         "cfg.max_daily_drawdown_pct"
       ],
-      "ts": "2026-12-24T03:26:49.460482+00:00",
+      "ts": "2026-12-24T07:12:06.713115+00:00",
       "abstain_reason": null,
       "details": {
         "advisories": [
@@ -848,7 +839,7 @@
         "state.hermes_events",
         "db.recent_trades"
       ],
-      "ts": "2026-12-24T03:26:49.460767+00:00",
+      "ts": "2026-12-24T07:12:06.713400+00:00",
       "abstain_reason": null,
       "details": {
         "by_strategy": {
@@ -872,7 +863,7 @@
       "confidence": 0.0,
       "rationale": "no cost or P&L data recorded yet",
       "inputs": [],
-      "ts": "2026-12-24T03:26:49.460783+00:00",
+      "ts": "2026-12-24T07:12:06.713416+00:00",
       "abstain_reason": "no cost or P&L data recorded yet",
       "details": {}
     },
@@ -887,14 +878,14 @@
       "inputs": [
         "intel.top_traders.load_payload"
       ],
-      "ts": "2026-12-24T03:26:49.461092+00:00",
+      "ts": "2026-12-24T07:12:06.713733+00:00",
       "abstain_reason": null,
       "details": {
         "signal": {
           "label": "INTELLIGENCE ONLY \u2014 not auto-copying",
           "assets": "{'BTC': 0.0, 'ETH': 0.0}",
           "net_bias": "short",
-          "ts": "2026-12-24T03:18:51.053314+00:00"
+          "ts": "2026-12-24T07:04:32.661847+00:00"
         }
       }
     },
@@ -907,29 +898,29 @@
       "confidence": 0.0,
       "rationale": "no symbol in context",
       "inputs": [],
-      "ts": "2026-12-24T03:26:49.461107+00:00",
+      "ts": "2026-12-24T07:12:06.713748+00:00",
       "abstain_reason": "no symbol in context",
       "details": {}
     }
   ],
   "options_flow": {
     "available": true,
-    "ts": "2026-12-24T03:18:47.153527+00:00",
-    "underlying_price": 47262.23,
+    "ts": "2026-12-24T07:04:27.643559+00:00",
+    "underlying_price": 47865.06,
     "flow_read": {
       "label": "INTELLIGENCE ONLY \u2014 not a trade signal",
       "bias": "defensive",
-      "put_call_oi_ratio": 0.687,
-      "nearest_expiry_skew": 13.98,
-      "term_slope": -17.92,
+      "put_call_oi_ratio": 0.685,
+      "nearest_expiry_skew": 11.61,
+      "term_slope": -24.55,
       "flags": [
-        "put/call OI ratio 0.69 \u2264 0.8 (call-skewed / complacent)",
-        "nearest-expiry put skew +14.0 IV points (puts trading rich)",
-        "term-structure backwardation -17.9 (near-term panic bid)"
+        "put/call OI ratio 0.68 \u2264 0.8 (call-skewed / complacent)",
+        "nearest-expiry put skew +11.6 IV points (puts trading rich)",
+        "term-structure backwardation -24.5 (near-term panic bid)"
       ]
     },
-    "option_oi_usd": 22478918547.28,
-    "volume_24h_usd": 57189870.0,
+    "option_oi_usd": 22828852660.01,
+    "volume_24h_usd": 45009840.4,
     "expiry_count": 9,
     "stale": false,
     "sources": [
@@ -939,11 +930,11 @@
   },
   "top_traders": {
     "available": true,
-    "ts": "2026-12-24T03:18:57.498548+00:00",
+    "ts": "2026-12-24T07:04:38.517927+00:00",
     "trader_count": 20,
     "top_trader": {
       "alias": "0xa822\u2026d748",
-      "pnl": 199478495.916794
+      "pnl": 315225543.267363
     },
     "copy_signal": {
       "label": "INTELLIGENCE ONLY \u2014 not auto-copying",
@@ -952,7 +943,7 @@
         "ETH": 0.0
       },
       "net_bias": "short",
-      "ts": "2026-12-24T03:18:51.053314+00:00"
+      "ts": "2026-12-24T07:04:32.661847+00:00"
     },
     "whale_alert_count": 0,
     "funds_tracked": 5,
@@ -965,7 +956,7 @@
   },
   "news": {
     "available": true,
-    "ts": "2026-12-24T03:19:29.888164+00:00",
+    "ts": "2026-12-24T07:05:10.046519+00:00",
     "fear_greed": {
       "value": 13.0,
       "classification": "Extreme Fear",
@@ -978,13 +969,13 @@
     },
     "volume_spikes": 0,
     "trending_coins": [
-      "TRUMP",
-      "TOSHI",
-      "ZEC",
-      "ETH",
-      "SOL",
       "BTC",
-      "VVV"
+      "HYPE",
+      "SOL",
+      "ONDO",
+      "ETH",
+      "STRK",
+      "PONS"
     ],
     "stale": true,
     "errors": 3,
@@ -996,10 +987,10 @@
   },
   "onchain": {
     "available": true,
-    "ts": "2026-12-24T03:19:46.472323+00:00",
+    "ts": "2026-12-24T07:05:27.368522+00:00",
     "fastest_fee_sat_vb": 2.0,
     "fee_pressure": "calm",
-    "tip_height": 981383,
+    "tip_height": 981404,
     "congestion": "heavy",
     "full_projected_blocks": 7,
     "hashrate_th_s": 966462976.3679808,
@@ -1010,7 +1001,7 @@
       "bias": "cautious",
       "note": "Fee pressure is calm while hashrate trends down \u2014 on-chain demand and miner commitment both read soft.",
       "disclaimer": "INTELLIGENCE ONLY \u2014 a demand/security gauge, not a trade directive",
-      "ts": "2026-12-24T03:19:46.472339+00:00"
+      "ts": "2026-12-24T07:05:27.368538+00:00"
     },
     "stale": false,
     "sources": [
@@ -1023,39 +1014,39 @@
   },
   "macro_pulse": {
     "available": true,
-    "ts": "2026-12-23T21:55:42.978876+00:00",
+    "ts": "2026-12-24T06:50:32.015724+00:00",
     "instrument_count": 4,
     "backdrop": {
       "window": "5d",
-      "dxy_chg_pct": 0.593,
-      "tnx_chg_pct": 3.906,
+      "dxy_chg_pct": 0.187,
+      "tnx_chg_pct": 2.717,
       "label": "INTELLIGENCE ONLY \u2014 mixed / neutral",
       "bias": "neutral",
-      "rationale": "DXY +0.59% and 10y yield +3.91% over the last 5d. Dollar and yields are not moving together \u2014 no clear directional macro read for crypto."
+      "rationale": "DXY +0.19% and 10y yield +2.72% over the last 5d. Dollar and yields are not moving together \u2014 no clear directional macro read for crypto."
     },
     "instruments": [
       {
         "symbol": "DX-Y.NYB",
-        "last": 106.347,
-        "chg_5d_pct": 0.593,
+        "last": 106.248,
+        "chg_5d_pct": 0.187,
         "trend_20d": "up"
       },
       {
         "symbol": "^TNX",
         "last": 5.028,
-        "chg_5d_pct": 3.906,
+        "chg_5d_pct": 2.717,
         "trend_20d": "up"
       },
       {
         "symbol": "GC=F",
-        "last": 3638.8,
-        "chg_5d_pct": 0.0,
+        "last": 3670.7,
+        "chg_5d_pct": -1.711,
         "trend_20d": "down"
       },
       {
         "symbol": "CL=F",
-        "last": 81.22,
-        "chg_5d_pct": 3.676,
+        "last": 80.75,
+        "chg_5d_pct": -0.932,
         "trend_20d": "down"
       }
     ],
@@ -1066,7 +1057,7 @@
   },
   "congress": {
     "available": true,
-    "ts": "2026-12-24T03:19:49.116506+00:00",
+    "ts": "2026-12-24T07:05:29.821575+00:00",
     "filing_count": 1049,
     "by_chamber": {
       "House": 1049
@@ -1087,45 +1078,45 @@
   "signal_attribution": {
     "available": true,
     "enabled": true,
-    "ts": "2026-12-24T03:17:05.871473+00:00",
-    "ledger_records": 3464500,
-    "pending_snapshots": 11323,
+    "ts": "2026-12-24T07:03:01.412436+00:00",
+    "ledger_records": 3468725,
+    "pending_snapshots": 11154,
     "engines_tracked": 12,
     "engines_ranked": 12,
     "min_observations": 20,
     "decay": 0.97,
     "top": [
       {
-        "engine": "AQR Factor",
-        "hit_rate": 0.718,
-        "mean_signed_bps": 47.34
-      },
-      {
-        "engine": "D.E. Shaw Options",
-        "hit_rate": 0.645,
-        "mean_signed_bps": 35.16
-      },
-      {
         "engine": "Citadel Securities MM",
-        "hit_rate": 0.594,
-        "mean_signed_bps": 33.78
+        "hit_rate": 0.786,
+        "mean_signed_bps": 53.1
+      },
+      {
+        "engine": "Sovereign Wealth",
+        "hit_rate": 0.786,
+        "mean_signed_bps": 53.1
+      },
+      {
+        "engine": "Goldman Technical",
+        "hit_rate": 0.759,
+        "mean_signed_bps": 39.2
       }
     ],
     "bottom": [
       {
         "engine": "Citadel Systematic",
-        "hit_rate": 0.379,
-        "mean_signed_bps": -33.78
+        "hit_rate": 0.214,
+        "mean_signed_bps": -53.1
       },
       {
         "engine": "Bridgewater Risk",
-        "hit_rate": 0.379,
-        "mean_signed_bps": -33.78
+        "hit_rate": 0.214,
+        "mean_signed_bps": -53.1
       },
       {
         "engine": "JPMorgan Fundamental",
-        "hit_rate": 0.365,
-        "mean_signed_bps": -33.12
+        "hit_rate": 0.235,
+        "mean_signed_bps": -49.28
       }
     ],
     "stale": false,
@@ -1137,33 +1128,33 @@
     "unavailable": false,
     "stale": false,
     "cycles_recorded": 721,
-    "newest_ts": "2026-12-24T03:27:21.996652+00:00",
+    "newest_ts": "2026-12-24T07:12:33.480084+00:00",
     "segments": {
       "brain_call": {
         "n": 721,
-        "p50": 31.206,
+        "p50": 31.191,
         "p95": 43.613,
         "p99": 49.696,
-        "last": 31.676,
+        "last": 26.124,
         "trend_ratio": 0.93,
         "degraded": false
       },
       "council_deliberate": {
         "n": 721,
-        "p50": 74.853,
+        "p50": 74.81,
         "p95": 87.071,
         "p99": 92.005,
-        "last": 88.064,
+        "last": 70.137,
         "trend_ratio": 1.058,
         "degraded": false
       },
       "feed_refresh": {
         "n": 721,
-        "p50": 2.375,
-        "p95": 3.825,
+        "p50": 2.368,
+        "p95": 3.795,
         "p99": 4.867,
-        "last": 2.876,
-        "trend_ratio": 1.089,
+        "last": 1.305,
+        "trend_ratio": 1.139,
         "degraded": false
       },
       "intel_congress": {
@@ -1208,7 +1199,7 @@
         "p95": 0.001,
         "p99": 0.001,
         "last": 0.001,
-        "trend_ratio": 1.049,
+        "trend_ratio": 1.494,
         "degraded": false
       },
       "intel_top_traders": {
@@ -1217,7 +1208,7 @@
         "p95": 0.0,
         "p99": 0.0,
         "last": 0.0,
-        "trend_ratio": 0.947,
+        "trend_ratio": 0.942,
         "degraded": false
       },
       "order_submission": {
@@ -1240,19 +1231,19 @@
       },
       "reporting": {
         "n": 721,
-        "p50": 48.308,
+        "p50": 48.238,
         "p95": 55.968,
         "p99": 59.59,
-        "last": 0.803,
+        "last": 0.583,
         "trend_ratio": 0.995,
         "degraded": false
       },
       "risk_checks": {
         "n": 721,
-        "p50": 0.178,
+        "p50": 0.177,
         "p95": 0.392,
         "p99": 0.488,
-        "last": 0.32,
+        "last": 0.177,
         "trend_ratio": 1.018,
         "degraded": false
       }
@@ -1298,109 +1289,109 @@
       "details": []
     },
     "council_calibration_accuracy": {
-      "Bridgewater Risk": 0.643,
-      "AQR Factor": 0.411,
-      "Citadel Securities MM": 0.328,
-      "Citadel Systematic": 0.643,
-      "Two Sigma Backtest": 0.647,
-      "Renaissance Patterns": 0.617,
-      "Goldman Technical": 0.501,
-      "JPMorgan Fundamental": 0.652,
-      "D.E. Shaw Options": 0.354,
-      "Sovereign Wealth": 0.328,
-      "Renaissance Medallion": 0.628,
-      "Millennium Pod": 0.459
+      "Bridgewater Risk": 0.415,
+      "AQR Factor": 0.553,
+      "Citadel Securities MM": 0.503,
+      "Citadel Systematic": 0.44,
+      "Two Sigma Backtest": 0.446,
+      "Renaissance Patterns": 0.467,
+      "Goldman Technical": 0.588,
+      "JPMorgan Fundamental": 0.442,
+      "D.E. Shaw Options": 0.507,
+      "Sovereign Wealth": 0.533,
+      "Renaissance Medallion": 0.426,
+      "Millennium Pod": 0.486
     },
     "dispersion": {
       "BTC/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.427,
-        "accurate_mass_pct": 0.56,
+        "dispersion": 0.418,
+        "accurate_mass_pct": 0.157,
         "k": 2.5
       },
       "ETH/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.42,
-        "accurate_mass_pct": 0.552,
+        "dispersion": 0.416,
+        "accurate_mass_pct": 0.153,
         "k": 2.5
       },
       "SOL/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.447,
-        "accurate_mass_pct": 0.53,
+        "dispersion": 0.436,
+        "accurate_mass_pct": 0.152,
         "k": 2.5
       },
       "LTC/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.443,
-        "accurate_mass_pct": 0.531,
+        "dispersion": 0.441,
+        "accurate_mass_pct": 0.151,
         "k": 2.5
       },
       "XRP/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.421,
-        "accurate_mass_pct": 0.536,
+        "dispersion": 0.411,
+        "accurate_mass_pct": 0.151,
         "k": 2.5
       },
       "DOGE/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.418,
-        "accurate_mass_pct": 0.541,
+        "dispersion": 0.426,
+        "accurate_mass_pct": 0.148,
         "k": 2.5
       },
       "ADA/USD": {
-        "scale": 0.3,
+        "scale": 0.801,
         "reason": "disagreement haircut",
-        "dispersion": 0.405,
-        "accurate_mass_pct": 0.533,
+        "dispersion": 0.079,
+        "accurate_mass_pct": 0.194,
         "k": 2.5
       },
       "AVAX/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.39,
-        "accurate_mass_pct": 0.553,
+        "dispersion": 0.384,
+        "accurate_mass_pct": 0.158,
         "k": 2.5
       },
       "LINK/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.504,
-        "accurate_mass_pct": 0.529,
+        "dispersion": 0.494,
+        "accurate_mass_pct": 0.152,
         "k": 2.5
       },
       "BCH/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.46,
-        "accurate_mass_pct": 0.536,
+        "dispersion": 0.47,
+        "accurate_mass_pct": 0.152,
         "k": 2.5
       },
       "UNI/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.571,
-        "accurate_mass_pct": 0.535,
+        "dispersion": 0.57,
+        "accurate_mass_pct": 0.15,
         "k": 2.5
       },
       "XLM/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.455,
-        "accurate_mass_pct": 0.576,
+        "dispersion": 0.416,
+        "accurate_mass_pct": 0.165,
         "k": 2.5
       },
       "ETC/USD": {
         "scale": 0.3,
         "reason": "disagreement haircut",
-        "dispersion": 0.401,
-        "accurate_mass_pct": 0.551,
+        "dispersion": 0.4,
+        "accurate_mass_pct": 0.152,
         "k": 2.5
       }
     },
@@ -1478,7 +1469,7 @@
         "result": "feeds fresh"
       }
     ],
-    "last_check": "2026-12-24T03:27:21.985887+00:00",
+    "last_check": "2026-12-24T07:12:33.463098+00:00",
     "latency_watch": {
       "stale": false,
       "unavailable": false,
@@ -1530,170 +1521,170 @@
         "correlation_matrix": [
           [
             1.0,
-            0.987,
-            0.887,
-            -0.189,
-            -0.999,
-            0.702,
-            -0.974,
-            -0.999,
-            -0.995,
-            -0.336,
-            0.986,
-            -0.285
+            0.991,
+            0.63,
+            -0.523,
+            -0.988,
+            0.755,
+            -0.939,
+            -0.981,
+            -0.947,
+            -0.214,
+            0.99,
+            -0.566
           ],
           [
-            0.987,
+            0.991,
             1.0,
-            0.94,
-            -0.314,
-            -0.988,
-            0.788,
-            -0.968,
+            0.643,
+            -0.6,
+            -0.972,
+            0.812,
+            -0.924,
+            -0.965,
+            -0.916,
+            -0.218,
+            1.0,
+            -0.639
+          ],
+          [
+            0.63,
+            0.643,
+            1.0,
+            -0.018,
+            -0.726,
+            0.246,
+            -0.799,
+            -0.747,
+            -0.779,
+            -0.355,
+            0.66,
+            -0.045
+          ],
+          [
+            -0.523,
+            -0.6,
+            -0.018,
+            1.0,
+            0.403,
+            -0.953,
+            0.315,
+            0.376,
+            0.24,
+            -0.027,
+            -0.589,
+            0.998
+          ],
+          [
             -0.988,
             -0.972,
-            -0.353,
+            -0.726,
+            0.403,
             1.0,
-            -0.408
+            -0.66,
+            0.97,
+            0.999,
+            0.984,
+            0.249,
+            -0.975,
+            0.448
           ],
           [
-            0.887,
-            0.94,
+            0.755,
+            0.812,
+            0.246,
+            -0.953,
+            -0.66,
             1.0,
-            -0.476,
-            -0.895,
-            0.857,
-            -0.9,
-            -0.899,
-            -0.867,
-            -0.361,
-            0.944,
-            -0.559
+            -0.576,
+            -0.637,
+            -0.52,
+            -0.057,
+            0.804,
+            -0.967
           ],
           [
-            -0.189,
-            -0.314,
-            -0.476,
+            -0.939,
+            -0.924,
+            -0.799,
+            0.315,
+            0.97,
+            -0.576,
             1.0,
-            0.179,
-            -0.831,
-            0.199,
-            0.179,
-            0.104,
-            0.111,
-            -0.32,
-            0.995
+            0.974,
+            0.972,
+            0.237,
+            -0.93,
+            0.357
           ],
           [
-            -0.999,
-            -0.988,
-            -0.895,
-            0.179,
+            -0.981,
+            -0.965,
+            -0.747,
+            0.376,
+            0.999,
+            -0.637,
+            0.974,
             1.0,
-            -0.696,
-            0.976,
-            1.0,
-            0.996,
-            0.338,
-            -0.987,
-            0.275
-          ],
-          [
-            0.702,
-            0.788,
-            0.857,
-            -0.831,
-            -0.696,
-            1.0,
-            -0.697,
-            -0.696,
-            -0.639,
-            -0.274,
-            0.792,
-            -0.882
-          ],
-          [
-            -0.974,
+            0.989,
+            0.256,
             -0.968,
-            -0.9,
-            0.199,
-            0.976,
-            -0.697,
-            1.0,
-            0.977,
-            0.971,
-            0.299,
-            -0.967,
-            0.292
+            0.421
           ],
           [
-            -0.999,
-            -0.988,
-            -0.899,
-            0.179,
+            -0.947,
+            -0.916,
+            -0.779,
+            0.24,
+            0.984,
+            -0.52,
+            0.972,
+            0.989,
             1.0,
-            -0.696,
-            0.977,
-            1.0,
-            0.997,
-            0.339,
-            -0.987,
-            0.275
+            0.27,
+            -0.922,
+            0.286
           ],
           [
-            -0.995,
-            -0.972,
-            -0.867,
-            0.104,
-            0.996,
+            -0.214,
+            -0.218,
+            -0.355,
+            -0.027,
+            0.249,
+            -0.057,
+            0.237,
+            0.256,
+            0.27,
+            1.0,
+            -0.224,
+            -0.016
+          ],
+          [
+            0.99,
+            1.0,
+            0.66,
+            -0.589,
+            -0.975,
+            0.804,
+            -0.93,
+            -0.968,
+            -0.922,
+            -0.224,
+            1.0,
+            -0.628
+          ],
+          [
+            -0.566,
             -0.639,
-            0.971,
-            0.997,
-            1.0,
-            0.33,
-            -0.97,
-            0.202
-          ],
-          [
-            -0.336,
-            -0.353,
-            -0.361,
-            0.111,
-            0.338,
-            -0.274,
-            0.299,
-            0.339,
-            0.33,
-            1.0,
-            -0.354,
-            0.147
-          ],
-          [
-            0.986,
-            1.0,
-            0.944,
-            -0.32,
-            -0.987,
-            0.792,
+            -0.045,
+            0.998,
+            0.448,
             -0.967,
-            -0.987,
-            -0.97,
-            -0.354,
-            1.0,
-            -0.414
-          ],
-          [
-            -0.285,
-            -0.408,
-            -0.559,
-            0.995,
-            0.275,
-            -0.882,
-            0.292,
-            0.275,
-            0.202,
-            0.147,
-            -0.414,
+            0.357,
+            0.421,
+            0.286,
+            -0.016,
+            -0.628,
             1.0
           ]
         ],
@@ -1720,170 +1711,170 @@
         "correlation_matrix": [
           [
             1.0,
-            0.989,
-            0.965,
-            -0.485,
-            -0.995,
-            0.794,
-            -0.984,
-            -0.983,
-            -0.998,
-            0.974,
-            0.988,
-            -0.756
-          ],
-          [
-            0.989,
-            1.0,
-            0.989,
-            -0.601,
-            -0.998,
-            0.87,
-            -0.993,
-            -0.999,
-            -0.993,
-            0.99,
-            1.0,
-            -0.839
-          ],
-          [
-            0.965,
-            0.989,
-            1.0,
-            -0.646,
-            -0.984,
-            0.889,
+            0.992,
+            0.951,
+            -0.559,
+            -0.996,
+            0.824,
+            -0.979,
             -0.988,
-            -0.991,
-            -0.978,
-            0.985,
-            0.99,
-            -0.862
-          ],
-          [
-            -0.485,
-            -0.601,
-            -0.646,
-            1.0,
-            0.554,
-            -0.916,
-            0.578,
-            0.626,
-            0.509,
-            -0.618,
-            -0.605,
-            0.938
-          ],
-          [
             -0.995,
-            -0.998,
-            -0.984,
-            0.554,
-            1.0,
-            -0.84,
-            0.994,
-            0.995,
-            0.998,
-            -0.987,
-            -0.998,
-            0.806
+            0.927,
+            0.991,
+            -0.792
           ],
           [
-            0.794,
-            0.87,
-            0.889,
-            -0.916,
-            -0.84,
+            0.992,
             1.0,
-            -0.853,
-            -0.885,
-            -0.81,
+            0.968,
+            -0.64,
+            -0.998,
+            0.876,
+            -0.986,
+            -0.999,
+            -0.99,
+            0.937,
+            1.0,
+            -0.848
+          ],
+          [
+            0.951,
+            0.968,
+            1.0,
+            -0.573,
+            -0.973,
+            0.81,
+            -0.987,
+            -0.965,
+            -0.975,
+            0.978,
+            0.97,
+            -0.78
+          ],
+          [
+            -0.559,
+            -0.64,
+            -0.573,
+            1.0,
+            0.588,
+            -0.93,
+            0.574,
+            0.663,
+            0.536,
+            -0.5,
+            -0.639,
+            0.948
+          ],
+          [
+            -0.996,
+            -0.998,
+            -0.973,
+            0.588,
+            1.0,
+            -0.842,
+            0.991,
+            0.995,
+            0.997,
+            -0.948,
+            -0.998,
+            0.812
+          ],
+          [
+            0.824,
+            0.876,
+            0.81,
+            -0.93,
+            -0.842,
+            1.0,
+            -0.826,
+            -0.89,
+            -0.806,
+            0.75,
             0.875,
-            0.872,
             -0.998
           ],
           [
-            -0.984,
-            -0.993,
-            -0.988,
-            0.578,
-            0.994,
-            -0.853,
-            1.0,
-            0.992,
-            0.991,
+            -0.979,
             -0.986,
-            -0.994,
-            0.82
+            -0.987,
+            0.574,
+            0.991,
+            -0.826,
+            1.0,
+            0.983,
+            0.991,
+            -0.966,
+            -0.987,
+            0.794
           ],
           [
-            -0.983,
+            -0.988,
+            -0.999,
+            -0.965,
+            0.663,
+            0.995,
+            -0.89,
+            0.983,
+            1.0,
+            0.985,
+            -0.933,
+            -0.999,
+            0.864
+          ],
+          [
+            -0.995,
+            -0.99,
+            -0.975,
+            0.536,
+            0.997,
+            -0.806,
+            0.991,
+            0.985,
+            1.0,
+            -0.956,
+            -0.991,
+            0.772
+          ],
+          [
+            0.927,
+            0.937,
+            0.978,
+            -0.5,
+            -0.948,
+            0.75,
+            -0.966,
+            -0.933,
+            -0.956,
+            1.0,
+            0.94,
+            -0.717
+          ],
+          [
+            0.991,
+            1.0,
+            0.97,
+            -0.639,
+            -0.998,
+            0.875,
+            -0.987,
             -0.999,
             -0.991,
-            0.626,
-            0.995,
-            -0.885,
-            0.992,
+            0.94,
             1.0,
-            0.988,
-            -0.991,
-            -1.0,
-            0.856
+            -0.848
           ],
           [
+            -0.792,
+            -0.848,
+            -0.78,
+            0.948,
+            0.812,
             -0.998,
-            -0.993,
-            -0.978,
-            0.509,
-            0.998,
-            -0.81,
-            0.991,
-            0.988,
-            1.0,
-            -0.982,
-            -0.992,
-            0.773
-          ],
-          [
-            0.974,
-            0.99,
-            0.985,
-            -0.618,
-            -0.987,
-            0.875,
-            -0.986,
-            -0.991,
-            -0.982,
-            1.0,
-            0.991,
-            -0.846
-          ],
-          [
-            0.988,
-            1.0,
-            0.99,
-            -0.605,
-            -0.998,
-            0.872,
-            -0.994,
-            -1.0,
-            -0.992,
-            0.991,
-            1.0,
-            -0.841
-          ],
-          [
-            -0.756,
-            -0.839,
-            -0.862,
-            0.938,
-            0.806,
-            -0.998,
-            0.82,
-            0.856,
-            0.773,
-            -0.846,
-            -0.841,
+            0.794,
+            0.864,
+            0.772,
+            -0.717,
+            -0.848,
             1.0
           ]
         ],
@@ -1910,170 +1901,170 @@
         "correlation_matrix": [
           [
             1.0,
-            0.991,
-            0.979,
-            -0.153,
+            0.993,
+            0.962,
+            -0.361,
+            -0.997,
+            0.57,
+            -0.922,
+            -0.99,
+            -0.993,
+            0.867,
+            0.993,
+            -0.457
+          ],
+          [
+            0.993,
+            1.0,
+            0.977,
+            -0.43,
+            -0.992,
+            0.629,
+            -0.954,
             -1.0,
-            0.454,
-            -0.93,
             -0.988,
-            -0.999,
-            0.972,
-            0.991,
-            -0.287
+            0.878,
+            1.0,
+            -0.522
           ],
           [
-            0.991,
+            0.962,
+            0.977,
             1.0,
-            0.995,
-            -0.264,
-            -0.993,
-            0.552,
-            -0.966,
-            -1.0,
-            -0.993,
-            0.981,
-            1.0,
-            -0.394
-          ],
-          [
-            0.979,
-            0.995,
-            1.0,
-            -0.305,
+            -0.342,
+            -0.977,
+            0.544,
             -0.982,
-            0.586,
+            -0.973,
             -0.982,
-            -0.996,
-            -0.985,
+            0.942,
             0.978,
-            0.996,
             -0.432
           ],
           [
-            -0.153,
-            -0.264,
-            -0.305,
+            -0.361,
+            -0.43,
+            -0.342,
             1.0,
-            0.155,
-            -0.95,
-            0.431,
-            0.287,
-            0.159,
-            -0.235,
-            -0.267,
-            0.99
+            0.316,
+            -0.972,
+            0.447,
+            0.455,
+            0.294,
+            -0.129,
+            -0.428,
+            0.994
           ],
           [
-            -1.0,
-            -0.993,
-            -0.982,
-            0.155,
+            -0.997,
+            -0.992,
+            -0.977,
+            0.316,
             1.0,
-            -0.456,
+            -0.529,
             0.935,
-            0.989,
+            0.987,
             0.999,
-            -0.976,
-            -0.993,
-            0.289
+            -0.9,
+            -0.992,
+            0.414
           ],
           [
-            0.454,
-            0.552,
-            0.586,
-            -0.95,
-            -0.456,
+            0.57,
+            0.629,
+            0.544,
+            -0.972,
+            -0.529,
             1.0,
-            -0.686,
-            -0.572,
-            -0.459,
-            0.521,
-            0.555,
-            -0.984
+            -0.628,
+            -0.651,
+            -0.509,
+            0.334,
+            0.627,
+            -0.991
           ],
           [
-            -0.93,
-            -0.966,
+            -0.922,
+            -0.954,
             -0.982,
-            0.431,
+            0.447,
             0.935,
-            -0.686,
+            -0.628,
             1.0,
-            0.971,
-            0.939,
-            -0.951,
-            -0.967,
-            0.549
+            0.955,
+            0.94,
+            -0.912,
+            -0.956,
+            0.529
           ],
           [
-            -0.988,
+            -0.99,
             -1.0,
-            -0.996,
-            0.287,
-            0.989,
-            -0.572,
-            0.971,
+            -0.973,
+            0.455,
+            0.987,
+            -0.651,
+            0.955,
             1.0,
-            0.989,
-            -0.981,
-            -1.0,
-            0.416
-          ],
-          [
+            0.983,
+            -0.87,
             -0.999,
+            0.546
+          ],
+          [
             -0.993,
-            -0.985,
-            0.159,
+            -0.988,
+            -0.982,
+            0.294,
             0.999,
-            -0.459,
-            0.939,
-            0.989,
+            -0.509,
+            0.94,
+            0.983,
             1.0,
-            -0.973,
-            -0.992,
-            0.293
+            -0.911,
+            -0.988,
+            0.391
           ],
           [
-            0.972,
-            0.981,
+            0.867,
+            0.878,
+            0.942,
+            -0.129,
+            -0.9,
+            0.334,
+            -0.912,
+            -0.87,
+            -0.911,
+            1.0,
+            0.881,
+            -0.219
+          ],
+          [
+            0.993,
+            1.0,
             0.978,
-            -0.235,
-            -0.976,
-            0.521,
-            -0.951,
-            -0.981,
-            -0.973,
-            1.0,
-            0.981,
-            -0.365
-          ],
-          [
-            0.991,
-            1.0,
-            0.996,
-            -0.267,
-            -0.993,
-            0.555,
-            -0.967,
-            -1.0,
+            -0.428,
             -0.992,
-            0.981,
+            0.627,
+            -0.956,
+            -0.999,
+            -0.988,
+            0.881,
             1.0,
-            -0.397
+            -0.52
           ],
           [
-            -0.287,
-            -0.394,
+            -0.457,
+            -0.522,
             -0.432,
-            0.99,
-            0.289,
-            -0.984,
-            0.549,
-            0.416,
-            0.293,
-            -0.365,
-            -0.397,
+            0.994,
+            0.414,
+            -0.991,
+            0.529,
+            0.546,
+            0.391,
+            -0.219,
+            -0.52,
             1.0
           ]
         ],
@@ -2100,170 +2091,170 @@
         "correlation_matrix": [
           [
             1.0,
-            0.967,
-            0.969,
-            0.781,
-            -0.173,
-            0.207,
-            -0.988,
+            0.961,
+            0.964,
+            0.631,
+            -0.272,
+            0.351,
+            -0.986,
             -0.997,
-            -0.999,
-            -0.517,
-            0.967,
-            -0.179
+            -0.998,
+            -0.583,
+            0.962,
+            -0.329
           ],
           [
-            0.967,
+            0.961,
             1.0,
-            0.977,
-            0.614,
-            -0.417,
-            0.426,
-            -0.959,
-            -0.982,
-            -0.963,
-            -0.357,
+            0.932,
+            0.409,
+            -0.522,
+            0.579,
+            -0.938,
+            -0.977,
+            -0.95,
+            -0.512,
             1.0,
-            -0.4
+            -0.561
           ],
           [
-            0.969,
-            0.977,
+            0.964,
+            0.932,
             1.0,
-            0.704,
-            -0.312,
-            0.302,
-            -0.974,
-            -0.982,
-            -0.974,
-            -0.467,
-            0.978,
-            -0.275
+            0.638,
+            -0.304,
+            0.319,
+            -0.976,
+            -0.97,
+            -0.972,
+            -0.493,
+            0.933,
+            -0.299
           ],
           [
-            0.781,
-            0.614,
-            0.704,
+            0.631,
+            0.409,
+            0.638,
             1.0,
-            0.417,
-            -0.447,
-            -0.775,
-            -0.745,
-            -0.795,
-            -0.768,
-            0.615,
-            0.473
-          ],
-          [
-            -0.173,
-            -0.417,
-            -0.312,
-            0.417,
-            1.0,
-            -0.914,
-            0.177,
-            0.24,
-            0.159,
+            0.507,
+            -0.503,
+            -0.663,
+            -0.589,
+            -0.666,
             -0.475,
-            -0.416,
-            0.916
+            0.412,
+            0.522
           ],
           [
-            0.207,
-            0.426,
-            0.302,
-            -0.447,
-            -0.914,
+            -0.272,
+            -0.522,
+            -0.304,
+            0.507,
             1.0,
-            -0.21,
-            -0.262,
-            -0.187,
-            0.446,
-            0.425,
+            -0.926,
+            0.239,
+            0.334,
+            0.239,
+            -0.092,
+            -0.52,
+            0.928
+          ],
+          [
+            0.351,
+            0.579,
+            0.319,
+            -0.503,
+            -0.926,
+            1.0,
+            -0.306,
+            -0.402,
+            -0.31,
+            -0.069,
+            0.576,
             -1.0
           ],
           [
-            -0.988,
-            -0.959,
-            -0.974,
-            -0.775,
-            0.177,
-            -0.21,
+            -0.986,
+            -0.938,
+            -0.976,
+            -0.663,
+            0.239,
+            -0.306,
             1.0,
-            0.989,
-            0.991,
-            0.542,
-            -0.959,
-            0.181
+            0.984,
+            0.99,
+            0.575,
+            -0.939,
+            0.285
           ],
           [
             -0.997,
-            -0.982,
-            -0.982,
-            -0.745,
-            0.24,
-            -0.262,
-            0.989,
+            -0.977,
+            -0.97,
+            -0.589,
+            0.334,
+            -0.402,
+            0.984,
             1.0,
-            0.996,
-            0.484,
-            -0.982,
-            0.234
+            0.995,
+            0.566,
+            -0.978,
+            0.381
           ],
           [
-            -0.999,
-            -0.963,
-            -0.974,
-            -0.795,
-            0.159,
-            -0.187,
-            0.991,
-            0.996,
+            -0.998,
+            -0.95,
+            -0.972,
+            -0.666,
+            0.239,
+            -0.31,
+            0.99,
+            0.995,
             1.0,
-            0.539,
-            -0.963,
-            0.158
+            0.586,
+            -0.951,
+            0.288
           ],
           [
-            -0.517,
-            -0.357,
-            -0.467,
-            -0.768,
+            -0.583,
+            -0.512,
+            -0.493,
             -0.475,
-            0.446,
-            0.542,
-            0.484,
-            0.539,
+            -0.092,
+            -0.069,
+            0.575,
+            0.566,
+            0.586,
             1.0,
-            -0.358,
-            -0.465
+            -0.512,
+            0.055
           ],
           [
-            0.967,
+            0.962,
             1.0,
-            0.978,
-            0.615,
-            -0.416,
-            0.425,
-            -0.959,
-            -0.982,
-            -0.963,
-            -0.358,
+            0.933,
+            0.412,
+            -0.52,
+            0.576,
+            -0.939,
+            -0.978,
+            -0.951,
+            -0.512,
             1.0,
-            -0.399
+            -0.558
           ],
           [
-            -0.179,
-            -0.4,
-            -0.275,
-            0.473,
-            0.916,
+            -0.329,
+            -0.561,
+            -0.299,
+            0.522,
+            0.928,
             -1.0,
-            0.181,
-            0.234,
-            0.158,
-            -0.465,
-            -0.399,
+            0.285,
+            0.381,
+            0.288,
+            0.055,
+            -0.558,
             1.0
           ]
         ],
@@ -2290,170 +2281,170 @@
         "correlation_matrix": [
           [
             1.0,
-            0.981,
-            0.978,
-            -0.437,
+            0.988,
+            0.834,
+            -0.623,
             -0.997,
-            0.735,
-            -0.999,
-            -0.998,
-            0.997,
-            0.558,
-            0.98,
-            -0.458
-          ],
-          [
-            0.981,
-            1.0,
-            0.996,
-            -0.602,
-            -0.993,
-            0.852,
-            -0.973,
-            -0.99,
-            0.967,
-            0.682,
-            1.0,
-            -0.621
-          ],
-          [
-            0.978,
-            0.996,
-            1.0,
-            -0.592,
-            -0.99,
-            0.844,
-            -0.972,
+            0.801,
+            -0.963,
             -0.988,
-            0.967,
-            0.687,
-            0.997,
-            -0.611
+            0.96,
+            0.644,
+            0.987,
+            -0.635
           ],
           [
-            -0.437,
-            -0.602,
-            -0.592,
+            0.988,
             1.0,
-            0.505,
-            -0.931,
-            0.401,
-            0.485,
-            -0.378,
-            -0.856,
-            -0.605,
+            0.844,
+            -0.701,
+            -0.995,
+            0.86,
+            -0.943,
+            -0.982,
+            0.936,
+            0.728,
+            1.0,
+            -0.712
+          ],
+          [
+            0.834,
+            0.844,
+            1.0,
+            -0.3,
+            -0.861,
+            0.516,
+            -0.938,
+            -0.909,
+            0.935,
+            0.555,
+            0.853,
+            -0.311
+          ],
+          [
+            -0.623,
+            -0.701,
+            -0.3,
+            1.0,
+            0.632,
+            -0.967,
+            0.425,
+            0.553,
+            -0.407,
+            -0.802,
+            -0.693,
             1.0
           ],
           [
             -0.997,
-            -0.993,
-            -0.99,
-            0.505,
+            -0.995,
+            -0.861,
+            0.632,
             1.0,
-            -0.785,
-            0.993,
-            1.0,
-            -0.99,
-            -0.61,
-            -0.992,
-            0.525
+            -0.809,
+            0.968,
+            0.994,
+            -0.963,
+            -0.672,
+            -0.995,
+            0.644
           ],
           [
-            0.735,
-            0.852,
-            0.844,
-            -0.931,
-            -0.785,
+            0.801,
+            0.86,
+            0.516,
+            -0.967,
+            -0.809,
             1.0,
-            -0.708,
-            -0.771,
-            0.69,
-            0.874,
+            -0.642,
+            -0.748,
+            0.627,
+            0.834,
             0.854,
-            -0.939
+            -0.97
           ],
           [
-            -0.999,
-            -0.973,
-            -0.972,
-            0.401,
-            0.993,
-            -0.708,
+            -0.963,
+            -0.943,
+            -0.938,
+            0.425,
+            0.968,
+            -0.642,
             1.0,
-            0.996,
+            0.989,
             -1.0,
-            -0.536,
-            -0.972,
-            0.423
+            -0.557,
+            -0.947,
+            0.438
           ],
           [
-            -0.998,
-            -0.99,
             -0.988,
-            0.485,
+            -0.982,
+            -0.909,
+            0.553,
+            0.994,
+            -0.748,
+            0.989,
             1.0,
-            -0.771,
-            0.996,
-            1.0,
-            -0.993,
-            -0.598,
-            -0.99,
-            0.506
+            -0.986,
+            -0.639,
+            -0.984,
+            0.565
           ],
           [
-            0.997,
-            0.967,
-            0.967,
-            -0.378,
-            -0.99,
-            0.69,
+            0.96,
+            0.936,
+            0.935,
+            -0.407,
+            -0.963,
+            0.627,
             -1.0,
-            -0.993,
+            -0.986,
             1.0,
-            0.52,
-            0.966,
-            -0.4
+            0.542,
+            0.94,
+            -0.42
           ],
           [
-            0.558,
-            0.682,
-            0.687,
-            -0.856,
-            -0.61,
-            0.874,
-            -0.536,
-            -0.598,
-            0.52,
+            0.644,
+            0.728,
+            0.555,
+            -0.802,
+            -0.672,
+            0.834,
+            -0.557,
+            -0.639,
+            0.542,
             1.0,
-            0.685,
-            -0.862
+            0.727,
+            -0.804
           ],
           [
-            0.98,
+            0.987,
             1.0,
-            0.997,
-            -0.605,
-            -0.992,
+            0.853,
+            -0.693,
+            -0.995,
             0.854,
-            -0.972,
-            -0.99,
-            0.966,
-            0.685,
+            -0.947,
+            -0.984,
+            0.94,
+            0.727,
             1.0,
-            -0.624
+            -0.703
           ],
           [
-            -0.458,
-            -0.621,
-            -0.611,
+            -0.635,
+            -0.712,
+            -0.311,
             1.0,
-            0.525,
-            -0.939,
-            0.423,
-            0.506,
-            -0.4,
-            -0.862,
-            -0.624,
+            0.644,
+            -0.97,
+            0.438,
+            0.565,
+            -0.42,
+            -0.804,
+            -0.703,
             1.0
           ]
         ],
@@ -2480,170 +2471,170 @@
         "correlation_matrix": [
           [
             1.0,
-            0.951,
-            0.728,
-            -0.416,
-            -0.994,
-            0.757,
-            -0.922,
-            -0.976,
-            0.955,
-            -0.327,
-            -0.361,
-            -0.379
-          ],
-          [
-            0.951,
-            1.0,
-            0.898,
-            -0.673,
-            -0.976,
-            0.919,
-            -0.95,
+            0.96,
+            0.725,
+            -0.421,
             -0.995,
+            0.779,
+            -0.923,
+            -0.981,
             0.958,
-            -0.043,
-            -0.603,
-            -0.642
+            -0.526,
+            -0.28,
+            -0.389
           ],
           [
-            0.728,
-            0.898,
+            0.96,
             1.0,
-            -0.885,
-            -0.795,
-            0.969,
-            -0.841,
-            -0.859,
-            0.825,
-            0.321,
-            -0.861,
-            -0.857
+            0.877,
+            -0.652,
+            -0.978,
+            0.92,
+            -0.945,
+            -0.995,
+            0.953,
+            -0.342,
+            -0.501,
+            -0.623
           ],
           [
-            -0.416,
-            -0.673,
-            -0.885,
+            0.725,
+            0.877,
             1.0,
-            0.496,
-            -0.908,
-            0.578,
-            0.598,
-            -0.533,
-            -0.645,
-            0.891,
-            0.997
-          ],
-          [
-            -0.994,
-            -0.976,
-            -0.795,
-            0.496,
-            1.0,
+            -0.858,
+            -0.786,
+            0.945,
+            -0.829,
+            -0.843,
+            0.807,
+            0.055,
             -0.812,
-            0.944,
-            0.993,
+            -0.823
+          ],
+          [
+            -0.421,
+            -0.652,
+            -0.858,
+            1.0,
+            0.484,
+            -0.895,
+            0.547,
+            0.579,
+            -0.495,
+            -0.257,
+            0.842,
+            0.996
+          ],
+          [
+            -0.995,
+            -0.978,
+            -0.786,
+            0.484,
+            1.0,
+            -0.821,
+            0.943,
+            0.994,
             -0.97,
-            0.246,
-            0.447,
-            0.459
+            0.46,
+            0.358,
+            0.45
           ],
           [
-            0.757,
-            0.919,
-            0.969,
-            -0.908,
-            -0.812,
+            0.779,
+            0.92,
+            0.945,
+            -0.895,
+            -0.821,
             1.0,
-            -0.841,
-            -0.877,
-            0.818,
-            0.313,
-            -0.798,
-            -0.891
+            -0.832,
+            -0.879,
+            0.808,
+            -0.081,
+            -0.707,
+            -0.879
           ],
           [
-            -0.922,
-            -0.95,
-            -0.841,
-            0.578,
-            0.944,
-            -0.841,
+            -0.923,
+            -0.945,
+            -0.829,
+            0.547,
+            0.943,
+            -0.832,
             1.0,
-            0.954,
-            -0.908,
-            0.121,
-            0.525,
+            0.95,
+            -0.904,
+            0.339,
+            0.432,
+            0.516
+          ],
+          [
+            -0.981,
+            -0.995,
+            -0.843,
+            0.579,
+            0.994,
+            -0.879,
+            0.95,
+            1.0,
+            -0.967,
+            0.395,
+            0.442,
             0.547
           ],
           [
-            -0.976,
-            -0.995,
-            -0.859,
-            0.598,
-            0.993,
-            -0.877,
-            0.954,
-            1.0,
-            -0.97,
-            0.134,
-            0.539,
-            0.563
-          ],
-          [
-            0.955,
             0.958,
-            0.825,
-            -0.533,
+            0.953,
+            0.807,
+            -0.495,
             -0.97,
-            0.818,
-            -0.908,
-            -0.97,
+            0.808,
+            -0.904,
+            -0.967,
             1.0,
-            -0.13,
-            -0.537,
-            -0.492
+            -0.356,
+            -0.439,
+            -0.455
           ],
           [
-            -0.327,
-            -0.043,
-            0.321,
-            -0.645,
-            0.246,
-            0.313,
-            0.121,
-            0.134,
-            -0.13,
+            -0.526,
+            -0.342,
+            0.055,
+            -0.257,
+            0.46,
+            -0.081,
+            0.339,
+            0.395,
+            -0.356,
             1.0,
-            -0.618,
-            -0.669
+            -0.413,
+            -0.26
           ],
           [
-            -0.361,
-            -0.603,
-            -0.861,
-            0.891,
-            0.447,
-            -0.798,
-            0.525,
-            0.539,
-            -0.537,
-            -0.618,
+            -0.28,
+            -0.501,
+            -0.812,
+            0.842,
+            0.358,
+            -0.707,
+            0.432,
+            0.442,
+            -0.439,
+            -0.413,
             1.0,
-            0.869
+            0.809
           ],
           [
-            -0.379,
-            -0.642,
-            -0.857,
-            0.997,
-            0.459,
-            -0.891,
+            -0.389,
+            -0.623,
+            -0.823,
+            0.996,
+            0.45,
+            -0.879,
+            0.516,
             0.547,
-            0.563,
-            -0.492,
-            -0.669,
-            0.869,
+            -0.455,
+            -0.26,
+            0.809,
             1.0
           ]
         ],
@@ -2666,174 +2657,174 @@
           "Renaissance Medallion",
           "Sovereign Wealth"
         ],
-        "covariance_share": 0.0,
+        "covariance_share": 0.441,
         "correlation_matrix": [
           [
             1.0,
-            0.98,
-            0.898,
-            -0.469,
-            -0.997,
-            0.697,
-            -0.992,
-            -0.986,
-            0.996,
-            0.413,
-            -0.182,
-            -0.506
-          ],
-          [
-            0.98,
+            0.995,
             1.0,
-            0.963,
-            -0.63,
-            -0.992,
-            0.822,
-            -0.988,
-            -0.999,
-            0.962,
-            0.556,
+            0.345,
             -0.329,
-            -0.663
-          ],
-          [
-            0.898,
-            0.963,
-            1.0,
-            -0.765,
-            -0.928,
-            0.908,
-            -0.934,
-            -0.957,
-            0.873,
-            0.688,
-            -0.521,
-            -0.791
-          ],
-          [
-            -0.469,
-            -0.63,
-            -0.765,
-            1.0,
-            0.528,
-            -0.96,
-            0.524,
-            0.605,
-            -0.397,
-            -0.869,
-            0.715,
-            0.999
-          ],
-          [
-            -0.997,
-            -0.992,
-            -0.928,
-            0.528,
-            1.0,
-            -0.744,
             0.996,
-            0.996,
-            -0.989,
-            -0.467,
-            0.239,
-            0.564
+            -0.959,
+            -0.881,
+            0.997,
+            0.998,
+            0.901,
+            -1.0
           ],
           [
-            0.697,
-            0.822,
-            0.908,
-            -0.96,
-            -0.744,
+            0.995,
             1.0,
-            -0.74,
-            -0.803,
-            0.638,
-            0.837,
-            -0.641,
-            -0.971
-          ],
-          [
-            -0.992,
-            -0.988,
-            -0.934,
-            0.524,
-            0.996,
-            -0.74,
+            0.995,
+            0.285,
+            -0.419,
+            0.998,
+            -0.981,
+            -0.923,
             1.0,
-            0.992,
-            -0.986,
-            -0.461,
-            0.239,
-            0.56
+            0.994,
+            0.893,
+            -0.996
           ],
           [
-            -0.986,
-            -0.999,
-            -0.957,
-            0.605,
-            0.996,
-            -0.803,
-            0.992,
             1.0,
-            -0.971,
-            -0.534,
-            0.308,
-            0.638
-          ],
-          [
-            0.996,
-            0.962,
-            0.873,
-            -0.397,
-            -0.989,
-            0.638,
-            -0.986,
-            -0.971,
+            0.995,
             1.0,
-            0.359,
-            -0.141,
-            -0.436
+            0.343,
+            -0.33,
+            0.997,
+            -0.959,
+            -0.882,
+            0.997,
+            0.998,
+            0.901,
+            -1.0
           ],
           [
-            0.413,
-            0.556,
-            0.688,
-            -0.869,
-            -0.467,
-            0.837,
-            -0.461,
-            -0.534,
-            0.359,
+            0.345,
+            0.285,
+            0.343,
             1.0,
-            -0.722,
-            -0.869
+            0.366,
+            0.268,
+            -0.194,
+            -0.034,
+            0.314,
+            0.32,
+            0.489,
+            -0.338
           ],
           [
-            -0.182,
             -0.329,
-            -0.521,
-            0.715,
-            0.239,
-            -0.641,
-            0.239,
-            0.308,
-            -0.141,
-            -0.722,
+            -0.419,
+            -0.33,
+            0.366,
             1.0,
-            0.707
+            -0.387,
+            0.582,
+            0.735,
+            -0.399,
+            -0.34,
+            -0.284,
+            0.333
           ],
           [
-            -0.506,
-            -0.663,
-            -0.791,
-            0.999,
-            0.564,
-            -0.971,
-            0.56,
-            0.638,
-            -0.436,
-            -0.869,
-            0.707,
+            0.996,
+            0.998,
+            0.997,
+            0.268,
+            -0.387,
+            1.0,
+            -0.973,
+            -0.91,
+            0.998,
+            0.996,
+            0.885,
+            -0.997
+          ],
+          [
+            -0.959,
+            -0.981,
+            -0.959,
+            -0.194,
+            0.582,
+            -0.973,
+            1.0,
+            0.978,
+            -0.977,
+            -0.961,
+            -0.859,
+            0.96
+          ],
+          [
+            -0.881,
+            -0.923,
+            -0.882,
+            -0.034,
+            0.735,
+            -0.91,
+            0.978,
+            1.0,
+            -0.914,
+            -0.886,
+            -0.778,
+            0.883
+          ],
+          [
+            0.997,
+            1.0,
+            0.997,
+            0.314,
+            -0.399,
+            0.998,
+            -0.977,
+            -0.914,
+            1.0,
+            0.996,
+            0.9,
+            -0.997
+          ],
+          [
+            0.998,
+            0.994,
+            0.998,
+            0.32,
+            -0.34,
+            0.996,
+            -0.961,
+            -0.886,
+            0.996,
+            1.0,
+            0.884,
+            -0.998
+          ],
+          [
+            0.901,
+            0.893,
+            0.901,
+            0.489,
+            -0.284,
+            0.885,
+            -0.859,
+            -0.778,
+            0.9,
+            0.884,
+            1.0,
+            -0.9
+          ],
+          [
+            -1.0,
+            -0.996,
+            -1.0,
+            -0.338,
+            0.333,
+            -0.997,
+            0.96,
+            0.883,
+            -0.997,
+            -0.998,
+            -0.9,
             1.0
           ]
         ],
@@ -2860,169 +2851,169 @@
         "correlation_matrix": [
           [
             1.0,
-            0.983,
-            0.986,
-            -0.68,
-            -0.986,
-            0.786,
-            -0.986,
-            -0.979,
-            -0.995,
-            0.944,
-            0.982,
-            -0.738
-          ],
-          [
-            0.983,
-            1.0,
-            0.991,
-            -0.797,
-            -1.0,
-            0.881,
-            -0.975,
-            -1.0,
-            -0.985,
-            0.985,
-            1.0,
-            -0.843
-          ],
-          [
-            0.986,
-            0.991,
-            1.0,
-            -0.736,
-            -0.992,
-            0.83,
-            -0.988,
-            -0.989,
-            -0.992,
-            0.964,
-            0.991,
-            -0.787
-          ],
-          [
-            -0.68,
-            -0.797,
-            -0.736,
-            1.0,
-            0.785,
-            -0.988,
-            0.675,
-            0.81,
-            0.683,
-            -0.866,
-            -0.798,
-            0.997
-          ],
-          [
-            -0.986,
-            -1.0,
-            -0.992,
-            0.785,
-            1.0,
-            -0.872,
-            0.977,
-            0.999,
+            0.987,
             0.988,
+            -0.693,
+            -0.989,
+            0.805,
+            -0.986,
+            -0.984,
+            -0.995,
+            0.908,
+            0.986,
+            -0.755
+          ],
+          [
+            0.987,
+            1.0,
+            0.99,
+            -0.792,
+            -1.0,
+            0.884,
             -0.982,
             -1.0,
-            0.833
+            -0.988,
+            0.945,
+            1.0,
+            -0.844
           ],
           [
-            0.786,
-            0.881,
-            0.83,
-            -0.988,
-            -0.872,
+            0.988,
+            0.99,
             1.0,
-            -0.778,
-            -0.891,
-            -0.788,
+            -0.727,
+            -0.991,
+            0.83,
+            -0.994,
+            -0.988,
+            -0.995,
             0.931,
-            0.882,
+            0.99,
+            -0.783
+          ],
+          [
+            -0.693,
+            -0.792,
+            -0.727,
+            1.0,
+            0.783,
+            -0.985,
+            0.7,
+            0.804,
+            0.692,
+            -0.824,
+            -0.793,
+            0.996
+          ],
+          [
+            -0.989,
+            -1.0,
+            -0.991,
+            0.783,
+            1.0,
+            -0.877,
+            0.983,
+            0.999,
+            0.99,
+            -0.942,
+            -1.0,
+            0.835
+          ],
+          [
+            0.805,
+            0.884,
+            0.83,
+            -0.985,
+            -0.877,
+            1.0,
+            -0.808,
+            -0.893,
+            -0.804,
+            0.893,
+            0.885,
             -0.997
           ],
           [
             -0.986,
-            -0.975,
-            -0.988,
-            0.675,
-            0.977,
-            -0.778,
+            -0.982,
+            -0.994,
+            0.7,
+            0.983,
+            -0.808,
             1.0,
-            0.971,
-            0.989,
-            -0.936,
-            -0.975,
-            0.731
+            0.979,
+            0.99,
+            -0.916,
+            -0.982,
+            0.759
           ],
           [
-            -0.979,
+            -0.984,
             -1.0,
-            -0.989,
-            0.81,
-            0.999,
-            -0.891,
-            0.971,
-            1.0,
-            0.981,
             -0.988,
+            0.804,
+            0.999,
+            -0.893,
+            0.979,
+            1.0,
+            0.984,
+            -0.947,
             -1.0,
             0.855
           ],
           [
             -0.995,
-            -0.985,
-            -0.992,
-            0.683,
-            0.988,
-            -0.788,
-            0.989,
-            0.981,
-            1.0,
-            -0.948,
-            -0.985,
-            0.74
-          ],
-          [
-            0.944,
-            0.985,
-            0.964,
-            -0.866,
-            -0.982,
-            0.931,
-            -0.936,
             -0.988,
-            -0.948,
+            -0.995,
+            0.692,
+            0.99,
+            -0.804,
+            0.99,
+            0.984,
             1.0,
-            0.985,
-            -0.903
+            -0.92,
+            -0.988,
+            0.754
           ],
           [
-            0.982,
+            0.908,
+            0.945,
+            0.931,
+            -0.824,
+            -0.942,
+            0.893,
+            -0.916,
+            -0.947,
+            -0.92,
             1.0,
-            0.991,
-            -0.798,
+            0.946,
+            -0.863
+          ],
+          [
+            0.986,
+            1.0,
+            0.99,
+            -0.793,
             -1.0,
-            0.882,
-            -0.975,
+            0.885,
+            -0.982,
             -1.0,
-            -0.985,
-            0.985,
+            -0.988,
+            0.946,
             1.0,
             -0.844
           ],
           [
-            -0.738,
-            -0.843,
-            -0.787,
-            0.997,
-            0.833,
+            -0.755,
+            -0.844,
+            -0.783,
+            0.996,
+            0.835,
             -0.997,
-            0.731,
+            0.759,
             0.855,
-            0.74,
-            -0.903,
+            0.754,
+            -0.863,
             -0.844,
             1.0
           ]
@@ -3051,169 +3042,169 @@
           [
             1.0,
             0.996,
-            0.941,
+            0.944,
             -0.878,
             -0.996,
             0.896,
             -0.976,
-            -0.997,
+            -0.998,
             0.989,
-            0.946,
-            0.995,
+            0.613,
+            0.996,
             -0.89
           ],
           [
             0.996,
             1.0,
             0.962,
-            -0.908,
+            -0.906,
             -0.995,
-            0.922,
-            -0.985,
+            0.92,
+            -0.986,
             -0.999,
             0.982,
-            0.948,
+            0.614,
             1.0,
-            -0.917
+            -0.914
           ],
           [
-            0.941,
+            0.944,
             0.962,
             1.0,
-            -0.872,
-            -0.962,
-            0.876,
-            -0.986,
-            -0.961,
-            0.949,
-            0.861,
+            -0.864,
+            -0.964,
+            0.868,
+            -0.988,
+            -0.963,
+            0.953,
+            0.539,
             0.963,
-            -0.87
+            -0.862
           ],
           [
             -0.878,
-            -0.908,
-            -0.872,
+            -0.906,
+            -0.864,
             1.0,
-            0.862,
+            0.86,
             -0.998,
-            0.875,
-            0.892,
-            -0.815,
-            -0.92,
-            -0.908,
+            0.872,
+            0.89,
+            -0.814,
+            -0.635,
+            -0.906,
             0.999
           ],
           [
             -0.996,
             -0.995,
-            -0.962,
-            0.862,
+            -0.964,
+            0.86,
             1.0,
-            -0.879,
+            -0.877,
             0.988,
             0.998,
             -0.996,
-            -0.925,
+            -0.59,
             -0.995,
-            0.872
+            0.87
           ],
           [
             0.896,
-            0.922,
-            0.876,
+            0.92,
+            0.868,
             -0.998,
-            -0.879,
+            -0.877,
             1.0,
-            -0.886,
-            -0.907,
-            0.835,
-            0.936,
-            0.922,
+            -0.882,
+            -0.905,
+            0.833,
+            0.646,
+            0.92,
             -1.0
           ],
           [
             -0.976,
-            -0.985,
             -0.986,
-            0.875,
+            -0.988,
+            0.872,
             0.988,
-            -0.886,
+            -0.882,
             1.0,
             0.987,
-            -0.979,
-            -0.9,
+            -0.98,
+            -0.573,
             -0.986,
-            0.88
+            0.876
           ],
           [
-            -0.997,
+            -0.998,
             -0.999,
-            -0.961,
-            0.892,
+            -0.963,
+            0.89,
             0.998,
-            -0.907,
+            -0.905,
             0.987,
             1.0,
-            -0.988,
-            -0.942,
+            -0.989,
+            -0.607,
             -0.999,
-            0.901
+            0.899
           ],
           [
             0.989,
             0.982,
-            0.949,
-            -0.815,
+            0.953,
+            -0.814,
             -0.996,
-            0.835,
-            -0.979,
-            -0.988,
+            0.833,
+            -0.98,
+            -0.989,
             1.0,
-            0.901,
+            0.565,
             0.982,
-            -0.827
+            -0.825
           ],
           [
-            0.946,
-            0.948,
-            0.861,
-            -0.92,
-            -0.925,
-            0.936,
-            -0.9,
-            -0.942,
-            0.901,
+            0.613,
+            0.614,
+            0.539,
+            -0.635,
+            -0.59,
+            0.646,
+            -0.573,
+            -0.607,
+            0.565,
             1.0,
-            0.948,
-            -0.932
+            0.613,
+            -0.645
           ],
           [
-            0.995,
+            0.996,
             1.0,
             0.963,
-            -0.908,
+            -0.906,
             -0.995,
-            0.922,
+            0.92,
             -0.986,
             -0.999,
             0.982,
-            0.948,
+            0.613,
             1.0,
-            -0.917
+            -0.914
           ],
           [
             -0.89,
-            -0.917,
-            -0.87,
+            -0.914,
+            -0.862,
             0.999,
-            0.872,
+            0.87,
             -1.0,
-            0.88,
-            0.901,
-            -0.827,
-            -0.932,
-            -0.917,
+            0.876,
+            0.899,
+            -0.825,
+            -0.645,
+            -0.914,
             1.0
           ]
         ],
@@ -3236,174 +3227,174 @@
           "Renaissance Medallion",
           "Sovereign Wealth"
         ],
-        "covariance_share": 0.0,
+        "covariance_share": 0.3986,
         "correlation_matrix": [
           [
             1.0,
-            0.976,
-            0.908,
-            -0.419,
-            -0.993,
-            0.715,
-            -0.994,
-            -0.991,
-            -0.997,
-            -0.736,
-            0.975,
-            -0.188
+            0.999,
+            1.0,
+            0.416,
+            -0.536,
+            0.979,
+            -0.988,
+            -0.818,
+            0.999,
+            1.0,
+            0.998,
+            -1.0
           ],
           [
-            0.976,
+            0.999,
             1.0,
-            0.958,
+            0.999,
+            0.389,
+            -0.581,
+            0.987,
+            -0.995,
+            -0.848,
+            0.995,
+            0.997,
+            1.0,
+            -0.999
+          ],
+          [
+            1.0,
+            0.999,
+            1.0,
+            0.416,
+            -0.537,
+            0.979,
+            -0.989,
+            -0.818,
+            0.999,
+            1.0,
+            0.998,
+            -1.0
+          ],
+          [
+            0.416,
+            0.389,
+            0.416,
+            1.0,
+            0.138,
+            0.239,
+            -0.365,
+            -0.091,
+            0.432,
+            0.418,
+            0.381,
+            -0.415
+          ],
+          [
+            -0.536,
+            -0.581,
+            -0.537,
+            0.138,
+            1.0,
+            -0.66,
+            0.656,
+            0.924,
+            -0.493,
+            -0.523,
             -0.593,
+            0.536
+          ],
+          [
+            0.979,
+            0.987,
+            0.979,
+            0.239,
+            -0.66,
+            1.0,
+            -0.989,
+            -0.893,
+            0.971,
+            0.977,
+            0.989,
+            -0.98
+          ],
+          [
+            -0.988,
             -0.995,
-            0.84,
-            -0.97,
+            -0.989,
+            -0.365,
+            0.656,
+            -0.989,
+            1.0,
+            0.895,
+            -0.98,
+            -0.986,
             -0.996,
-            -0.969,
-            -0.611,
-            1.0,
-            -0.384
+            0.988
           ],
           [
-            0.908,
-            0.958,
+            -0.818,
+            -0.848,
+            -0.818,
+            -0.091,
+            0.924,
+            -0.893,
+            0.895,
             1.0,
-            -0.651,
-            -0.939,
-            0.864,
-            -0.924,
-            -0.948,
-            -0.915,
-            -0.558,
-            0.96,
-            -0.463
+            -0.788,
+            -0.809,
+            -0.856,
+            0.818
           ],
           [
-            -0.419,
+            0.999,
+            0.995,
+            0.999,
+            0.432,
+            -0.493,
+            0.971,
+            -0.98,
+            -0.788,
+            1.0,
+            0.999,
+            0.993,
+            -0.999
+          ],
+          [
+            1.0,
+            0.997,
+            1.0,
+            0.418,
+            -0.523,
+            0.977,
+            -0.986,
+            -0.809,
+            0.999,
+            1.0,
+            0.996,
+            -1.0
+          ],
+          [
+            0.998,
+            1.0,
+            0.998,
+            0.381,
             -0.593,
-            -0.651,
-            1.0,
-            0.515,
-            -0.934,
-            0.407,
-            0.525,
-            0.391,
-            -0.087,
-            -0.596,
-            0.97
-          ],
-          [
-            -0.993,
-            -0.995,
-            -0.939,
-            0.515,
-            1.0,
-            -0.786,
-            0.987,
-            1.0,
-            0.988,
-            0.67,
-            -0.995,
-            0.295
-          ],
-          [
-            0.715,
-            0.84,
-            0.864,
-            -0.934,
-            -0.786,
-            1.0,
-            -0.704,
-            -0.793,
-            -0.693,
-            -0.224,
-            0.842,
-            -0.821
-          ],
-          [
-            -0.994,
-            -0.97,
-            -0.924,
-            0.407,
-            0.987,
-            -0.704,
-            1.0,
-            0.987,
+            0.989,
+            -0.996,
+            -0.856,
+            0.993,
             0.996,
-            0.741,
-            -0.97,
-            0.175
+            1.0,
+            -0.998
           ],
           [
-            -0.991,
-            -0.996,
-            -0.948,
-            0.525,
-            1.0,
-            -0.793,
-            0.987,
-            1.0,
-            0.987,
-            0.667,
-            -0.996,
-            0.305
-          ],
-          [
-            -0.997,
-            -0.969,
-            -0.915,
-            0.391,
+            -1.0,
+            -0.999,
+            -1.0,
+            -0.415,
+            0.536,
+            -0.98,
             0.988,
-            -0.693,
-            0.996,
-            0.987,
-            1.0,
-            0.759,
-            -0.968,
-            0.158
-          ],
-          [
-            -0.736,
-            -0.611,
-            -0.558,
-            -0.087,
-            0.67,
-            -0.224,
-            0.741,
-            0.667,
-            0.759,
-            1.0,
-            -0.61,
-            -0.297
-          ],
-          [
-            0.975,
-            1.0,
-            0.96,
-            -0.596,
-            -0.995,
-            0.842,
-            -0.97,
-            -0.996,
-            -0.968,
-            -0.61,
-            1.0,
-            -0.387
-          ],
-          [
-            -0.188,
-            -0.384,
-            -0.463,
-            0.97,
-            0.295,
-            -0.821,
-            0.175,
-            0.305,
-            0.158,
-            -0.297,
-            -0.387,
+            0.818,
+            -0.999,
+            -1.0,
+            -0.998,
             1.0
           ]
         ],
@@ -3430,170 +3421,170 @@
         "correlation_matrix": [
           [
             1.0,
-            0.982,
-            0.974,
-            -0.318,
-            -0.985,
-            0.695,
-            -0.991,
-            -0.989,
+            0.986,
+            0.945,
+            -0.419,
+            -0.981,
+            0.758,
+            -0.978,
             -0.99,
-            0.927,
-            0.982,
-            -0.895
+            -0.979,
+            0.892,
+            0.986,
+            -0.922
           ],
           [
-            0.982,
+            0.986,
             1.0,
-            0.988,
-            -0.456,
-            -0.997,
-            0.794,
-            -0.975,
+            0.967,
+            -0.492,
+            -0.995,
+            0.808,
+            -0.974,
             -0.999,
             -0.982,
-            0.972,
+            0.937,
             1.0,
-            -0.953
+            -0.954
           ],
           [
-            0.974,
-            0.988,
+            0.945,
+            0.967,
             1.0,
-            -0.364,
-            -0.996,
-            0.722,
+            -0.316,
+            -0.987,
+            0.666,
             -0.986,
-            -0.991,
-            -0.99,
-            0.943,
+            -0.972,
+            -0.988,
+            0.935,
+            0.966,
+            -0.864
+          ],
+          [
+            -0.419,
+            -0.492,
+            -0.316,
+            1.0,
+            0.419,
+            -0.909,
+            0.286,
+            0.456,
+            0.324,
+            -0.502,
+            -0.493,
+            0.729
+          ],
+          [
+            -0.981,
+            -0.995,
+            -0.987,
+            0.419,
+            1.0,
+            -0.755,
             0.988,
-            -0.91
+            0.997,
+            0.994,
+            -0.939,
+            -0.995,
+            0.924
           ],
           [
-            -0.318,
-            -0.456,
-            -0.364,
+            0.758,
+            0.808,
+            0.666,
+            -0.909,
+            -0.755,
             1.0,
-            0.403,
-            -0.901,
-            0.251,
-            0.416,
-            0.287,
-            -0.598,
-            -0.456,
-            0.703
+            -0.657,
+            -0.784,
+            -0.685,
+            0.775,
+            0.809,
+            -0.947
           ],
           [
-            -0.985,
-            -0.997,
-            -0.996,
-            0.403,
-            1.0,
-            -0.757,
-            0.986,
-            0.999,
-            0.992,
-            -0.958,
-            -0.997,
-            0.933
-          ],
-          [
-            0.695,
-            0.794,
-            0.722,
-            -0.901,
-            -0.757,
-            1.0,
-            -0.643,
-            -0.767,
-            -0.671,
-            0.876,
-            0.795,
-            -0.941
-          ],
-          [
-            -0.991,
-            -0.975,
+            -0.978,
+            -0.974,
             -0.986,
-            0.251,
-            0.986,
-            -0.643,
+            0.286,
+            0.988,
+            -0.657,
             1.0,
-            0.984,
+            0.982,
             0.998,
-            -0.907,
-            -0.975,
+            -0.904,
+            -0.974,
             0.864
           ],
           [
-            -0.989,
-            -0.999,
-            -0.991,
-            0.416,
-            0.999,
-            -0.767,
-            0.984,
-            1.0,
-            0.99,
-            -0.962,
-            -0.999,
-            0.939
-          ],
-          [
             -0.99,
-            -0.982,
-            -0.99,
-            0.287,
-            0.992,
-            -0.671,
-            0.998,
-            0.99,
-            1.0,
-            -0.921,
-            -0.982,
-            0.882
-          ],
-          [
-            0.927,
-            0.972,
-            0.943,
-            -0.598,
-            -0.958,
-            0.876,
-            -0.907,
-            -0.962,
-            -0.921,
-            1.0,
-            0.972,
-            -0.976
-          ],
-          [
+            -0.999,
+            -0.972,
+            0.456,
+            0.997,
+            -0.784,
             0.982,
             1.0,
             0.988,
-            -0.456,
-            -0.997,
-            0.795,
-            -0.975,
+            -0.933,
             -0.999,
-            -0.982,
-            0.972,
-            1.0,
-            -0.953
+            0.941
           ],
           [
-            -0.895,
-            -0.953,
-            -0.91,
-            0.703,
-            0.933,
-            -0.941,
+            -0.979,
+            -0.982,
+            -0.988,
+            0.324,
+            0.994,
+            -0.685,
+            0.998,
+            0.988,
+            1.0,
+            -0.915,
+            -0.981,
+            0.882
+          ],
+          [
+            0.892,
+            0.937,
+            0.935,
+            -0.502,
+            -0.939,
+            0.775,
+            -0.904,
+            -0.933,
+            -0.915,
+            1.0,
+            0.937,
+            -0.901
+          ],
+          [
+            0.986,
+            1.0,
+            0.966,
+            -0.493,
+            -0.995,
+            0.809,
+            -0.974,
+            -0.999,
+            -0.981,
+            0.937,
+            1.0,
+            -0.954
+          ],
+          [
+            -0.922,
+            -0.954,
+            -0.864,
+            0.729,
+            0.924,
+            -0.947,
             0.864,
-            0.939,
+            0.941,
             0.882,
-            -0.976,
-            -0.953,
+            -0.901,
+            -0.954,
             1.0
           ]
         ],
@@ -3616,174 +3607,174 @@
           "Renaissance Medallion",
           "Sovereign Wealth"
         ],
-        "covariance_share": 0.0,
+        "covariance_share": 0.5094,
         "correlation_matrix": [
           [
             1.0,
-            0.978,
-            0.984,
-            0.92,
-            -0.998,
-            0.643,
-            -0.999,
-            -0.994,
-            -0.999,
-            0.327,
-            0.978,
-            0.39
-          ],
-          [
-            0.978,
+            0.988,
             1.0,
+            -0.756,
+            -0.712,
             0.998,
-            0.821,
-            -0.99,
-            0.785,
-            -0.972,
-            -0.995,
-            -0.969,
-            0.472,
-            1.0,
-            0.194
-          ],
-          [
-            0.984,
-            0.998,
-            1.0,
-            0.843,
-            -0.993,
-            0.758,
-            -0.979,
-            -0.997,
-            -0.977,
-            0.442,
-            0.998,
-            0.234
-          ],
-          [
-            0.92,
-            0.821,
-            0.843,
-            1.0,
-            -0.894,
-            0.292,
-            -0.932,
-            -0.872,
-            -0.935,
-            0.005,
-            0.821,
-            0.719
-          ],
-          [
-            -0.998,
-            -0.99,
-            -0.993,
-            -0.894,
-            1.0,
-            -0.69,
-            0.995,
             0.999,
+            -0.489,
+            0.977,
+            0.877,
+            0.987,
+            -1.0
+          ],
+          [
+            0.988,
+            1.0,
+            0.988,
+            -0.688,
+            -0.81,
             0.994,
-            -0.373,
-            -0.99,
-            -0.331
+            0.979,
+            -0.617,
+            0.935,
+            0.906,
+            1.0,
+            -0.988
           ],
           [
-            0.643,
-            0.785,
-            0.758,
-            0.292,
-            -0.69,
             1.0,
-            -0.619,
-            -0.723,
-            -0.612,
-            0.786,
-            0.786,
-            -0.454
-          ],
-          [
-            -0.999,
-            -0.972,
-            -0.979,
-            -0.932,
-            0.995,
-            -0.619,
+            0.988,
             1.0,
-            0.99,
-            1.0,
-            -0.302,
-            -0.972,
-            -0.418
-          ],
-          [
-            -0.994,
-            -0.995,
-            -0.997,
-            -0.872,
-            0.999,
-            -0.723,
-            0.99,
-            1.0,
-            0.989,
-            -0.406,
-            -0.995,
-            -0.287
-          ],
-          [
-            -0.999,
-            -0.969,
-            -0.977,
-            -0.935,
-            0.994,
-            -0.612,
-            1.0,
-            0.989,
-            1.0,
-            -0.295,
-            -0.969,
-            -0.427
-          ],
-          [
-            0.327,
-            0.472,
-            0.442,
-            0.005,
-            -0.373,
-            0.786,
-            -0.302,
-            -0.406,
-            -0.295,
-            1.0,
-            0.473,
-            -0.566
-          ],
-          [
-            0.978,
-            1.0,
+            -0.756,
+            -0.712,
             0.998,
-            0.821,
-            -0.99,
-            0.786,
-            -0.972,
-            -0.995,
-            -0.969,
-            0.473,
-            1.0,
-            0.193
+            0.999,
+            -0.489,
+            0.977,
+            0.877,
+            0.987,
+            -1.0
           ],
           [
-            0.39,
-            0.194,
-            0.234,
-            0.719,
-            -0.331,
-            -0.454,
-            -0.418,
-            -0.287,
-            -0.427,
-            -0.566,
-            0.193,
+            -0.756,
+            -0.688,
+            -0.756,
+            1.0,
+            0.221,
+            -0.756,
+            -0.783,
+            -0.018,
+            -0.853,
+            -0.708,
+            -0.683,
+            0.76
+          ],
+          [
+            -0.712,
+            -0.81,
+            -0.712,
+            0.221,
+            1.0,
+            -0.742,
+            -0.674,
+            0.96,
+            -0.55,
+            -0.772,
+            -0.815,
+            0.711
+          ],
+          [
+            0.998,
+            0.994,
+            0.998,
+            -0.756,
+            -0.742,
+            1.0,
+            0.994,
+            -0.529,
+            0.968,
+            0.9,
+            0.993,
+            -0.998
+          ],
+          [
+            0.999,
+            0.979,
+            0.999,
+            -0.783,
+            -0.674,
+            0.994,
+            1.0,
+            -0.443,
+            0.987,
+            0.868,
+            0.977,
+            -0.999
+          ],
+          [
+            -0.489,
+            -0.617,
+            -0.489,
+            -0.018,
+            0.96,
+            -0.529,
+            -0.443,
+            1.0,
+            -0.298,
+            -0.621,
+            -0.624,
+            0.489
+          ],
+          [
+            0.977,
+            0.935,
+            0.977,
+            -0.853,
+            -0.55,
+            0.968,
+            0.987,
+            -0.298,
+            1.0,
+            0.825,
+            0.932,
+            -0.978
+          ],
+          [
+            0.877,
+            0.906,
+            0.877,
+            -0.708,
+            -0.772,
+            0.9,
+            0.868,
+            -0.621,
+            0.825,
+            1.0,
+            0.907,
+            -0.879
+          ],
+          [
+            0.987,
+            1.0,
+            0.987,
+            -0.683,
+            -0.815,
+            0.993,
+            0.977,
+            -0.624,
+            0.932,
+            0.907,
+            1.0,
+            -0.987
+          ],
+          [
+            -1.0,
+            -0.988,
+            -1.0,
+            0.76,
+            0.711,
+            -0.998,
+            -0.999,
+            0.489,
+            -0.978,
+            -0.879,
+            -0.987,
             1.0
           ]
         ],
@@ -3810,170 +3801,170 @@
         "correlation_matrix": [
           [
             1.0,
-            0.988,
-            0.968,
-            -0.533,
-            -0.985,
-            0.834,
-            -0.957,
-            -0.989,
-            0.996,
-            0.92,
-            0.987,
-            -0.693
+            0.99,
+            0.975,
+            -0.459,
+            -0.988,
+            0.833,
+            -0.965,
+            -0.991,
+            0.995,
+            0.725,
+            0.989,
+            -0.664
           ],
           [
-            0.988,
+            0.99,
             1.0,
-            0.992,
-            -0.643,
+            0.99,
+            -0.549,
             -1.0,
-            0.9,
+            0.885,
             -0.986,
             -1.0,
-            0.977,
-            0.961,
+            0.98,
+            0.757,
             1.0,
-            -0.784
+            -0.739
           ],
           [
-            0.968,
-            0.992,
+            0.975,
+            0.99,
             1.0,
-            -0.677,
-            -0.993,
-            0.913,
+            -0.572,
+            -0.991,
+            0.892,
             -0.997,
-            -0.992,
-            0.962,
-            0.962,
-            0.993,
-            -0.806
+            -0.991,
+            0.972,
+            0.735,
+            0.991,
+            -0.75
           ],
           [
-            -0.533,
-            -0.643,
-            -0.677,
+            -0.459,
+            -0.549,
+            -0.572,
             1.0,
-            0.654,
-            -0.911,
-            0.706,
-            0.635,
-            -0.479,
-            -0.708,
-            -0.646,
-            0.979
+            0.561,
+            -0.873,
+            0.602,
+            0.541,
+            -0.4,
+            -0.602,
+            -0.552,
+            0.968
           ],
           [
-            -0.985,
+            -0.988,
             -1.0,
-            -0.993,
-            0.654,
+            -0.991,
+            0.561,
             1.0,
-            -0.906,
-            0.987,
+            -0.892,
+            0.986,
             1.0,
-            -0.974,
-            -0.963,
+            -0.977,
+            -0.763,
             -1.0,
-            0.793
+            0.748
           ],
           [
-            0.834,
-            0.9,
-            0.913,
-            -0.911,
-            -0.906,
+            0.833,
+            0.885,
+            0.892,
+            -0.873,
+            -0.892,
             1.0,
-            -0.926,
-            -0.895,
-            0.797,
-            0.911,
-            0.902,
-            -0.976
+            -0.904,
+            -0.881,
+            0.795,
+            0.771,
+            0.887,
+            -0.966
           ],
           [
-            -0.957,
+            -0.965,
             -0.986,
             -0.997,
-            0.706,
-            0.987,
-            -0.926,
+            0.602,
+            0.986,
+            -0.904,
             1.0,
             0.985,
-            -0.948,
             -0.96,
+            -0.736,
             -0.987,
-            0.828
+            0.772
           ],
           [
-            -0.989,
+            -0.991,
             -1.0,
-            -0.992,
-            0.635,
+            -0.991,
+            0.541,
             1.0,
-            -0.895,
+            -0.881,
             0.985,
             1.0,
-            -0.98,
-            -0.959,
+            -0.982,
+            -0.753,
             -1.0,
-            0.777
+            0.732
           ],
           [
-            0.996,
-            0.977,
-            0.962,
-            -0.479,
-            -0.974,
-            0.797,
-            -0.948,
-            -0.98,
-            1.0,
-            0.901,
-            0.977,
-            -0.645
-          ],
-          [
-            0.92,
-            0.961,
-            0.962,
-            -0.708,
-            -0.963,
-            0.911,
+            0.995,
+            0.98,
+            0.972,
+            -0.4,
+            -0.977,
+            0.795,
             -0.96,
-            -0.959,
-            0.901,
+            -0.982,
             1.0,
-            0.962,
-            -0.826
+            0.685,
+            0.98,
+            -0.612
           ],
           [
-            0.987,
+            0.725,
+            0.757,
+            0.735,
+            -0.602,
+            -0.763,
+            0.771,
+            -0.736,
+            -0.753,
+            0.685,
             1.0,
-            0.993,
-            -0.646,
+            0.756,
+            -0.715
+          ],
+          [
+            0.989,
+            1.0,
+            0.991,
+            -0.552,
             -1.0,
-            0.902,
+            0.887,
             -0.987,
             -1.0,
-            0.977,
-            0.962,
+            0.98,
+            0.756,
             1.0,
-            -0.787
+            -0.741
           ],
           [
-            -0.693,
-            -0.784,
-            -0.806,
-            0.979,
-            0.793,
-            -0.976,
-            0.828,
-            0.777,
-            -0.645,
-            -0.826,
-            -0.787,
+            -0.664,
+            -0.739,
+            -0.75,
+            0.968,
+            0.748,
+            -0.966,
+            0.772,
+            0.732,
+            -0.612,
+            -0.715,
+            -0.741,
             1.0
           ]
         ],
@@ -3982,8 +3973,8 @@
     },
     "flags": [],
     "council": {
-      "mean_covariance_share": 0.0,
-      "max_covariance_share": 0.0,
+      "mean_covariance_share": 0.1038,
+      "max_covariance_share": 0.5094,
       "symbols_measured": 13
     },
     "book": {
@@ -3993,7 +3984,7 @@
       "avg_pairwise_corr": null,
       "names": []
     },
-    "cycle": 7782
+    "cycle": 7785
   },
   "risk_attribution": {
     "status": "invalid",
@@ -4045,10 +4036,10 @@
   "council": [
     {
       "symbol": "BTC/USD",
-      "price": 47040.19,
-      "conviction": 0.41,
+      "price": 47694.96,
+      "conviction": 0.425,
       "direction": "flat",
-      "composite": -0.179,
+      "composite": -0.151,
       "risk_multiplier": 0.355,
       "agents": [
         {
@@ -4056,14 +4047,14 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=927.97, 20-50 slope=-0.227, Q-mom=-42.2%"
+          "rationale": "MACD=968.83, 20-50 slope=-0.223, Q-mom=-41.4%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.546,
-          "confidence": 0.673,
-          "rationale": "ann.Sharpe=-1.22, win-rate=48%"
+          "score": -0.533,
+          "confidence": 0.667,
+          "rationale": "ann.Sharpe=-1.19, win-rate=48%"
         },
         {
           "name": "Bridgewater Risk",
@@ -4075,23 +4066,23 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.222,
-          "confidence": 0.375,
-          "rationale": "z(20)=+0.38 (mean-revert), autocorr=+0.17"
+          "score": -0.423,
+          "confidence": 0.451,
+          "rationale": "z(20)=+0.75 (mean-revert), autocorr=+0.17"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": 0.229,
+          "score": 0.157,
           "confidence": 0.5,
-          "rationale": "RSI=51, MACD-hist=+927.97"
+          "rationale": "RSI=53, MACD-hist=+968.83"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.379,
+          "score": -0.365,
           "confidence": 0.45,
-          "rationale": "px/200d=0.69, drawdown-from-1y-high=-46% (proxy)"
+          "rationale": "px/200d=0.70, drawdown-from-1y-high=-45% (proxy)"
         },
         {
           "name": "D.E. Shaw Options",
@@ -4103,9 +4094,9 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.204,
+          "score": 0.187,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+11.1%, value=+42.2%, quality=-0.39"
+          "rationale": "mom(12-1)=+9.8%, value=+41.4%, quality=-0.39"
         },
         {
           "name": "Citadel Securities MM",
@@ -4117,32 +4108,32 @@
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": -0.0,
+          "score": 0.0,
           "confidence": 0.5,
-          "rationale": "ann.alpha=-0.0%, beta=+1.00, beta-neutrality=0.50"
+          "rationale": "ann.alpha=+0.0%, beta=+1.00, beta-neutrality=0.50"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.114,
+          "score": -0.111,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.91), coint-z=+1.10"
+          "rationale": "state=calm (p_stay=0.91), coint-z=-3.39"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
-          "score": 0.373,
+          "score": 0.369,
           "confidence": 0.4,
-          "rationale": "secular trend=-31%, structural drawdown=-46% (accumulate dips)"
+          "rationale": "secular trend=-30%, structural drawdown=-45% (accumulate dips)"
         }
       ]
     },
     {
       "symbol": "ETH/USD",
-      "price": 1528.99,
-      "conviction": 0.409,
+      "price": 1541.64,
+      "conviction": 0.424,
       "direction": "flat",
-      "composite": -0.182,
+      "composite": -0.151,
       "risk_multiplier": 0.298,
       "agents": [
         {
@@ -4150,14 +4141,14 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=29.31, 20-50 slope=-0.140, Q-mom=-35.9%"
+          "rationale": "MACD=30.14, 20-50 slope=-0.139, Q-mom=-35.4%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.436,
-          "confidence": 0.618,
-          "rationale": "ann.Sharpe=-0.93, win-rate=50%"
+          "score": -0.428,
+          "confidence": 0.614,
+          "rationale": "ann.Sharpe=-0.92, win-rate=50%"
         },
         {
           "name": "Bridgewater Risk",
@@ -4169,23 +4160,23 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.559,
-          "confidence": 0.51,
-          "rationale": "z(20)=+1.05 (mean-revert), autocorr=+0.04"
+          "score": -0.626,
+          "confidence": 0.545,
+          "rationale": "z(20)=+1.22 (mean-revert), autocorr=+0.04"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": -0.019,
+          "score": -0.054,
           "confidence": 0.5,
-          "rationale": "RSI=58, MACD-hist=+29.31"
+          "rationale": "RSI=59, MACD-hist=+30.14"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.267,
+          "score": -0.257,
           "confidence": 0.45,
-          "rationale": "px/200d=0.75, drawdown-from-1y-high=-45% (proxy)"
+          "rationale": "px/200d=0.76, drawdown-from-1y-high=-44% (proxy)"
         },
         {
           "name": "D.E. Shaw Options",
@@ -4197,46 +4188,46 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.082,
+          "score": 0.071,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+5.3%, value=+35.9%, quality=-0.47"
+          "rationale": "mom(12-1)=+4.5%, value=+35.4%, quality=-0.47"
         },
         {
           "name": "Citadel Securities MM",
           "persona": "Order-flow microstructure",
-          "score": 0.135,
+          "score": 0.134,
           "confidence": 0.54,
           "rationale": "VPIN order-flow toxicity=0.15 (1=max adverse selection)"
         },
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": 0.244,
-          "confidence": 0.687,
-          "rationale": "ann.alpha=+6.2%, beta=+1.03, beta-neutrality=0.48"
+          "score": 0.223,
+          "confidence": 0.67,
+          "rationale": "ann.alpha=+5.7%, beta=+1.03, beta-neutrality=0.48"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.103,
+          "score": -0.101,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.89), coint-z=+1.83"
+          "rationale": "state=calm (p_stay=0.89), coint-z=+1.77"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
-          "score": 0.392,
+          "score": 0.39,
           "confidence": 0.4,
-          "rationale": "secular trend=-25%, structural drawdown=-45% (accumulate dips)"
+          "rationale": "secular trend=-24%, structural drawdown=-44% (accumulate dips)"
         }
       ]
     },
     {
       "symbol": "SOL/USD",
-      "price": 58.95,
-      "conviction": 0.448,
+      "price": 59.57,
+      "conviction": 0.463,
       "direction": "flat",
-      "composite": -0.104,
+      "composite": -0.075,
       "risk_multiplier": 0.277,
       "agents": [
         {
@@ -4244,14 +4235,14 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=1.10, 20-50 slope=-0.172, Q-mom=-43.1%"
+          "rationale": "MACD=1.14, 20-50 slope=-0.170, Q-mom=-42.4%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.368,
-          "confidence": 0.584,
-          "rationale": "ann.Sharpe=-0.77, win-rate=48%"
+          "score": -0.359,
+          "confidence": 0.579,
+          "rationale": "ann.Sharpe=-0.75, win-rate=48%"
         },
         {
           "name": "Bridgewater Risk",
@@ -4263,23 +4254,23 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.224,
-          "confidence": 0.376,
-          "rationale": "z(20)=+0.38 (mean-revert), autocorr=+0.04"
+          "score": -0.376,
+          "confidence": 0.432,
+          "rationale": "z(20)=+0.66 (mean-revert), autocorr=+0.04"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": 0.149,
+          "score": 0.088,
           "confidence": 0.5,
-          "rationale": "RSI=53, MACD-hist=+1.10"
+          "rationale": "RSI=55, MACD-hist=+1.14"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.34,
+          "score": -0.329,
           "confidence": 0.45,
-          "rationale": "px/200d=0.69, drawdown-from-1y-high=-52% (proxy)"
+          "rationale": "px/200d=0.70, drawdown-from-1y-high=-51% (proxy)"
         },
         {
           "name": "D.E. Shaw Options",
@@ -4291,61 +4282,61 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.2,
+          "score": 0.188,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+14.3%, value=+43.1%, quality=-0.50"
+          "rationale": "mom(12-1)=+13.4%, value=+42.4%, quality=-0.50"
         },
         {
           "name": "Citadel Securities MM",
           "persona": "Order-flow microstructure",
           "score": 0.129,
-          "confidence": 0.534,
+          "confidence": 0.533,
           "rationale": "VPIN order-flow toxicity=0.17 (1=max adverse selection)"
         },
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": 0.461,
-          "confidence": 0.874,
-          "rationale": "ann.alpha=+12.5%, beta=+1.06, beta-neutrality=0.47"
+          "score": 0.448,
+          "confidence": 0.862,
+          "rationale": "ann.alpha=+12.1%, beta=+1.06, beta-neutrality=0.47"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.091,
+          "score": -0.088,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.87), coint-z=+0.93"
+          "rationale": "state=calm (p_stay=0.87), coint-z=+0.89"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
-          "score": 0.436,
+          "score": 0.434,
           "confidence": 0.4,
-          "rationale": "secular trend=-31%, structural drawdown=-52% (accumulate dips)"
+          "rationale": "secular trend=-30%, structural drawdown=-51% (accumulate dips)"
         }
       ]
     },
     {
       "symbol": "LTC/USD",
-      "price": 42.05,
-      "conviction": 0.427,
+      "price": 42.38,
+      "conviction": 0.441,
       "direction": "flat",
-      "composite": -0.145,
-      "risk_multiplier": 0.299,
+      "composite": -0.117,
+      "risk_multiplier": 0.298,
       "agents": [
         {
           "name": "Citadel Systematic",
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=0.65, 20-50 slope=-0.080, Q-mom=-28.5%"
+          "rationale": "MACD=0.68, 20-50 slope=-0.079, Q-mom=-27.9%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.29,
-          "confidence": 0.545,
-          "rationale": "ann.Sharpe=-0.60, win-rate=50%"
+          "score": -0.282,
+          "confidence": 0.541,
+          "rationale": "ann.Sharpe=-0.58, win-rate=51%"
         },
         {
           "name": "Bridgewater Risk",
@@ -4357,23 +4348,23 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.465,
-          "confidence": 0.468,
-          "rationale": "z(20)=+0.84 (mean-revert), autocorr=+0.08"
+          "score": -0.507,
+          "confidence": 0.486,
+          "rationale": "z(20)=+0.93 (mean-revert), autocorr=+0.08"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": -0.485,
+          "score": -0.521,
           "confidence": 0.5,
-          "rationale": "RSI=73, MACD-hist=+0.65"
+          "rationale": "RSI=75, MACD-hist=+0.68"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.086,
+          "score": -0.075,
           "confidence": 0.45,
-          "rationale": "px/200d=0.85, drawdown-from-1y-high=-42% (proxy)"
+          "rationale": "px/200d=0.86, drawdown-from-1y-high=-42% (proxy)"
         },
         {
           "name": "D.E. Shaw Options",
@@ -4385,46 +4376,46 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": -0.067,
+          "score": -0.079,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=-4.8%, value=+28.5%, quality=-0.47"
+          "rationale": "mom(12-1)=-5.6%, value=+27.9%, quality=-0.47"
         },
         {
           "name": "Citadel Securities MM",
           "persona": "Order-flow microstructure",
-          "score": 0.149,
+          "score": 0.148,
           "confidence": 0.556,
           "rationale": "VPIN order-flow toxicity=0.11 (1=max adverse selection)"
         },
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": 0.469,
-          "confidence": 0.881,
-          "rationale": "ann.alpha=+12.7%, beta=+0.85, beta-neutrality=0.57"
+          "score": 0.457,
+          "confidence": 0.87,
+          "rationale": "ann.alpha=+12.3%, beta=+0.85, beta-neutrality=0.57"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.067,
+          "score": -0.065,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.94), coint-z=+2.01"
+          "rationale": "state=calm (p_stay=0.94), coint-z=+1.99"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
-          "score": 0.406,
+          "score": 0.404,
           "confidence": 0.4,
-          "rationale": "secular trend=-15%, structural drawdown=-42% (accumulate dips)"
+          "rationale": "secular trend=-14%, structural drawdown=-42% (accumulate dips)"
         }
       ]
     },
     {
       "symbol": "XRP/USD",
-      "price": 0.78,
-      "conviction": 0.385,
+      "price": 0.79,
+      "conviction": 0.396,
       "direction": "flat",
-      "composite": -0.23,
+      "composite": -0.209,
       "risk_multiplier": 0.281,
       "agents": [
         {
@@ -4432,42 +4423,42 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=0.01, 20-50 slope=-0.162, Q-mom=-40.7%"
+          "rationale": "MACD=0.01, 20-50 slope=-0.159, Q-mom=-39.9%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.539,
-          "confidence": 0.67,
-          "rationale": "ann.Sharpe=-1.21, win-rate=46%"
+          "score": -0.529,
+          "confidence": 0.664,
+          "rationale": "ann.Sharpe=-1.18, win-rate=46%"
         },
         {
           "name": "Bridgewater Risk",
           "persona": "Risk parity / vol-target",
-          "score": -0.298,
+          "score": -0.299,
           "confidence": 0.6,
           "rationale": "ann.vol=49% vs target 15%, risk_scale=0.30"
         },
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.128,
-          "confidence": 0.343,
-          "rationale": "z(20)=+0.22 (mean-revert), autocorr=+0.14"
+          "score": -0.403,
+          "confidence": 0.442,
+          "rationale": "z(20)=+0.71 (mean-revert), autocorr=+0.14"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": 0.284,
+          "score": 0.202,
           "confidence": 0.5,
-          "rationale": "RSI=49, MACD-hist=+0.01"
+          "rationale": "RSI=51, MACD-hist=+0.01"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.385,
+          "score": -0.372,
           "confidence": 0.45,
-          "rationale": "px/200d=0.67, drawdown-from-1y-high=-51% (proxy)"
+          "rationale": "px/200d=0.68, drawdown-from-1y-high=-50% (proxy)"
         },
         {
           "name": "D.E. Shaw Options",
@@ -4479,46 +4470,46 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.133,
+          "score": 0.116,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+8.7%, value=+40.7%, quality=-0.49"
+          "rationale": "mom(12-1)=+7.5%, value=+39.9%, quality=-0.49"
         },
         {
           "name": "Citadel Securities MM",
           "persona": "Order-flow microstructure",
-          "score": 0.136,
+          "score": 0.135,
           "confidence": 0.541,
           "rationale": "VPIN order-flow toxicity=0.15 (1=max adverse selection)"
         },
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": -0.418,
-          "confidence": 0.834,
-          "rationale": "ann.alpha=-11.1%, beta=+1.06, beta-neutrality=0.47"
+          "score": -0.42,
+          "confidence": 0.836,
+          "rationale": "ann.alpha=-11.2%, beta=+1.06, beta-neutrality=0.47"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.141,
+          "score": -0.137,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.90), coint-z=+0.10"
+          "rationale": "state=calm (p_stay=0.91), coint-z=+0.08"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
-          "score": 0.417,
+          "score": 0.414,
           "confidence": 0.4,
-          "rationale": "secular trend=-33%, structural drawdown=-51% (accumulate dips)"
+          "rationale": "secular trend=-32%, structural drawdown=-50% (accumulate dips)"
         }
       ]
     },
     {
       "symbol": "DOGE/USD",
       "price": 0.05,
-      "conviction": 0.361,
+      "conviction": 0.377,
       "direction": "flat",
-      "composite": -0.278,
+      "composite": -0.246,
       "risk_multiplier": 0.264,
       "agents": [
         {
@@ -4526,12 +4517,12 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=0.00, 20-50 slope=-0.153, Q-mom=-36.7%"
+          "rationale": "MACD=0.00, 20-50 slope=-0.153, Q-mom=-36.6%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.545,
+          "score": -0.544,
           "confidence": 0.672,
           "rationale": "ann.Sharpe=-1.22, win-rate=47%"
         },
@@ -4545,21 +4536,21 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.556,
-          "confidence": 0.509,
-          "rationale": "z(20)=+1.04 (mean-revert), autocorr=+0.05"
+          "score": -0.571,
+          "confidence": 0.517,
+          "rationale": "z(20)=+1.08 (mean-revert), autocorr=+0.05"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": -0.012,
+          "score": -0.017,
           "confidence": 0.5,
           "rationale": "RSI=58, MACD-hist=+0.00"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.357,
+          "score": -0.355,
           "confidence": 0.45,
           "rationale": "px/200d=0.67, drawdown-from-1y-high=-57% (proxy)"
         },
@@ -4573,9 +4564,9 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.127,
+          "score": 0.125,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+11.5%, value=+36.7%, quality=-0.52"
+          "rationale": "mom(12-1)=+11.3%, value=+36.6%, quality=-0.52"
         },
         {
           "name": "Citadel Securities MM",
@@ -4587,16 +4578,16 @@
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": -0.507,
+          "score": -0.547,
           "confidence": 0.9,
-          "rationale": "ann.alpha=-14.0%, beta=+1.08, beta-neutrality=0.46"
+          "rationale": "ann.alpha=-15.4%, beta=+1.08, beta-neutrality=0.46"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
           "score": -0.149,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.85), coint-z=-0.17"
+          "rationale": "state=calm (p_stay=0.85), coint-z=-0.24"
         },
         {
           "name": "Sovereign Wealth",
@@ -4610,103 +4601,103 @@
     {
       "symbol": "ADA/USD",
       "price": 0.13,
-      "conviction": 0.368,
-      "direction": "flat",
-      "composite": -0.263,
-      "risk_multiplier": 0.233,
+      "conviction": 0.513,
+      "direction": "long",
+      "composite": 0.026,
+      "risk_multiplier": 1.0,
       "agents": [
         {
           "name": "Citadel Systematic",
           "persona": "Trend/Systematic",
-          "score": -1.0,
-          "confidence": 1.0,
-          "rationale": "MACD=0.00, 20-50 slope=-0.137, Q-mom=-39.9%"
+          "score": 0.0,
+          "confidence": 0.3,
+          "rationale": "MACD=0.00, 20-50 slope=+0.000, Q-mom=+0.0%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.501,
-          "confidence": 0.65,
-          "rationale": "ann.Sharpe=-1.10, win-rate=45%"
+          "score": 0.0,
+          "confidence": 0.2,
+          "rationale": "insufficient history"
         },
         {
           "name": "Bridgewater Risk",
           "persona": "Risk parity / vol-target",
-          "score": -0.355,
+          "score": 0.146,
           "confidence": 0.6,
-          "rationale": "ann.vol=59% vs target 15%, risk_scale=0.25"
+          "rationale": "ann.vol=0% vs target 15%, risk_scale=1.00"
         },
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.143,
-          "confidence": 0.348,
-          "rationale": "z(20)=+0.24 (mean-revert), autocorr=+0.13"
+          "score": 0.0,
+          "confidence": 0.2,
+          "rationale": "insufficient history"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": 0.115,
+          "score": 0.0,
           "confidence": 0.5,
-          "rationale": "RSI=54, MACD-hist=+0.00"
+          "rationale": "RSI=50, MACD-hist=+0.00"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.325,
+          "score": 0.0,
           "confidence": 0.45,
-          "rationale": "px/200d=0.69, drawdown-from-1y-high=-55% (proxy)"
+          "rationale": "px/200d=1.00, drawdown-from-1y-high=+0% (proxy)"
         },
         {
           "name": "D.E. Shaw Options",
           "persona": "Vol surface / premium",
-          "score": 0.168,
-          "confidence": 0.735,
-          "rationale": "vol=59%, IV-rank=78% \u2192 premium-sell favorability 78%"
+          "score": 0.0,
+          "confidence": 0.65,
+          "rationale": "vol=25%, IV-rank=50% \u2192 premium-sell favorability 50%"
         },
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.095,
+          "score": -0.1,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+9.3%, value=+39.9%, quality=-0.59"
+          "rationale": "mom(12-1)=+0.0%, value=-0.0%, quality=-0.25"
         },
         {
           "name": "Citadel Securities MM",
           "persona": "Order-flow microstructure",
-          "score": 0.133,
-          "confidence": 0.538,
-          "rationale": "VPIN order-flow toxicity=0.15 (1=max adverse selection)"
+          "score": 0.185,
+          "confidence": 0.6,
+          "rationale": "VPIN order-flow toxicity=0.00 (1=max adverse selection)"
         },
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": -0.52,
-          "confidence": 0.9,
-          "rationale": "ann.alpha=-14.4%, beta=+1.11, beta-neutrality=0.44"
+          "score": 0.0,
+          "confidence": 0.5,
+          "rationale": "ann.alpha=+0.0%, beta=+1.00, beta-neutrality=0.50"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.154,
+          "score": 0.0,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.77), coint-z=+0.59"
+          "rationale": "state=calm (p_stay=0.50), coint-z=+0.00"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
-          "score": 0.466,
+          "score": 0.0,
           "confidence": 0.4,
-          "rationale": "secular trend=-31%, structural drawdown=-55% (accumulate dips)"
+          "rationale": "secular trend=+0%, structural drawdown=+0% (accumulate dips)"
         }
       ]
     },
     {
       "symbol": "AVAX/USD",
-      "price": 5.83,
-      "conviction": 0.4,
+      "price": 5.85,
+      "conviction": 0.416,
       "direction": "flat",
-      "composite": -0.199,
+      "composite": -0.169,
       "risk_multiplier": 0.24,
       "agents": [
         {
@@ -4714,14 +4705,14 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=0.08, 20-50 slope=-0.145, Q-mom=-36.1%"
+          "rationale": "MACD=0.08, 20-50 slope=-0.144, Q-mom=-35.8%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.361,
-          "confidence": 0.58,
-          "rationale": "ann.Sharpe=-0.76, win-rate=49%"
+          "score": -0.358,
+          "confidence": 0.579,
+          "rationale": "ann.Sharpe=-0.75, win-rate=49%"
         },
         {
           "name": "Bridgewater Risk",
@@ -4733,21 +4724,21 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.282,
-          "confidence": 0.397,
-          "rationale": "z(20)=+0.48 (mean-revert), autocorr=+0.06"
+          "score": -0.347,
+          "confidence": 0.421,
+          "rationale": "z(20)=+0.60 (mean-revert), autocorr=+0.06"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": -0.005,
+          "score": -0.027,
           "confidence": 0.5,
           "rationale": "RSI=58, MACD-hist=+0.08"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.196,
+          "score": -0.191,
           "confidence": 0.45,
           "rationale": "px/200d=0.78, drawdown-from-1y-high=-50% (proxy)"
         },
@@ -4761,9 +4752,9 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.047,
+          "score": 0.042,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+6.3%, value=+36.1%, quality=-0.58"
+          "rationale": "mom(12-1)=+6.0%, value=+35.8%, quality=-0.58"
         },
         {
           "name": "Citadel Securities MM",
@@ -4775,21 +4766,21 @@
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": -0.085,
-          "confidence": 0.564,
-          "rationale": "ann.alpha=-2.1%, beta=+0.92, beta-neutrality=0.54"
+          "score": -0.122,
+          "confidence": 0.592,
+          "rationale": "ann.alpha=-3.1%, beta=+0.91, beta-neutrality=0.54"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.104,
+          "score": -0.103,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.90), coint-z=+1.15"
+          "rationale": "state=calm (p_stay=0.90), coint-z=+1.08"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
-          "score": 0.451,
+          "score": 0.45,
           "confidence": 0.4,
           "rationale": "secular trend=-22%, structural drawdown=-50% (accumulate dips)"
         }
@@ -4797,10 +4788,10 @@
     },
     {
       "symbol": "LINK/USD",
-      "price": 7.75,
-      "conviction": 0.464,
+      "price": 7.76,
+      "conviction": 0.483,
       "direction": "flat",
-      "composite": -0.073,
+      "composite": -0.034,
       "risk_multiplier": 0.263,
       "agents": [
         {
@@ -4808,13 +4799,13 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=0.15, 20-50 slope=-0.151, Q-mom=-35.2%"
+          "rationale": "MACD=0.15, 20-50 slope=-0.150, Q-mom=-35.1%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.151,
-          "confidence": 0.476,
+          "score": -0.15,
+          "confidence": 0.475,
           "rationale": "ann.Sharpe=-0.30, win-rate=49%"
         },
         {
@@ -4827,21 +4818,21 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.527,
-          "confidence": 0.495,
-          "rationale": "z(20)=+0.98 (mean-revert), autocorr=-0.05"
+          "score": -0.532,
+          "confidence": 0.498,
+          "rationale": "z(20)=+0.99 (mean-revert), autocorr=-0.05"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": -0.187,
+          "score": -0.194,
           "confidence": 0.5,
           "rationale": "RSI=63, MACD-hist=+0.15"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.178,
+          "score": -0.177,
           "confidence": 0.45,
           "rationale": "px/200d=0.79, drawdown-from-1y-high=-50% (proxy)"
         },
@@ -4855,9 +4846,9 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.1,
+          "score": 0.097,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+9.8%, value=+35.2%, quality=-0.52"
+          "rationale": "mom(12-1)=+9.6%, value=+35.1%, quality=-0.52"
         },
         {
           "name": "Citadel Securities MM",
@@ -4869,16 +4860,16 @@
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": 0.806,
+          "score": 0.789,
           "confidence": 0.9,
-          "rationale": "ann.alpha=+27.9%, beta=+0.96, beta-neutrality=0.52"
+          "rationale": "ann.alpha=+26.7%, beta=+0.96, beta-neutrality=0.52"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.038,
+          "score": -0.037,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.82), coint-z=+1.36"
+          "rationale": "state=calm (p_stay=0.82), coint-z=+1.28"
         },
         {
           "name": "Sovereign Wealth",
@@ -4891,10 +4882,10 @@
     },
     {
       "symbol": "BCH/USD",
-      "price": 182.97,
-      "conviction": 0.344,
+      "price": 183.06,
+      "conviction": 0.36,
       "direction": "flat",
-      "composite": -0.313,
+      "composite": -0.28,
       "risk_multiplier": 0.202,
       "agents": [
         {
@@ -4902,13 +4893,13 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=1.94, 20-50 slope=-0.112, Q-mom=-33.3%"
+          "rationale": "MACD=1.93, 20-50 slope=-0.112, Q-mom=-33.4%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
           "score": -0.569,
-          "confidence": 0.684,
+          "confidence": 0.685,
           "rationale": "ann.Sharpe=-1.29, win-rate=43%"
         },
         {
@@ -4921,21 +4912,21 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.137,
-          "confidence": 0.346,
-          "rationale": "z(20)=+0.23 (mean-revert), autocorr=+0.05"
+          "score": -0.146,
+          "confidence": 0.349,
+          "rationale": "z(20)=+0.25 (mean-revert), autocorr=+0.05"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": 0.202,
+          "score": 0.207,
           "confidence": 0.5,
-          "rationale": "RSI=51, MACD-hist=+1.94"
+          "rationale": "RSI=51, MACD-hist=+1.93"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.135,
+          "score": -0.134,
           "confidence": 0.45,
           "rationale": "px/200d=0.78, drawdown-from-1y-high=-61% (proxy)"
         },
@@ -4949,9 +4940,9 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.044,
+          "score": 0.045,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+11.6%, value=+33.3%, quality=-0.68"
+          "rationale": "mom(12-1)=+11.7%, value=+33.4%, quality=-0.68"
         },
         {
           "name": "Citadel Securities MM",
@@ -4963,16 +4954,16 @@
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": -0.89,
+          "score": -0.903,
           "confidence": 0.9,
-          "rationale": "ann.alpha=-35.5%, beta=+1.14, beta-neutrality=0.43"
+          "rationale": "ann.alpha=-37.2%, beta=+1.14, beta-neutrality=0.43"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
           "score": -0.206,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.92), coint-z=+0.51"
+          "rationale": "state=calm (p_stay=0.92), coint-z=+0.45"
         },
         {
           "name": "Sovereign Wealth",
@@ -4985,10 +4976,10 @@
     },
     {
       "symbol": "UNI/USD",
-      "price": 4.39,
-      "conviction": 0.478,
+      "price": 4.43,
+      "conviction": 0.494,
       "direction": "flat",
-      "composite": -0.044,
+      "composite": -0.011,
       "risk_multiplier": 0.178,
       "agents": [
         {
@@ -4996,14 +4987,14 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=0.12, 20-50 slope=-0.175, Q-mom=-37.3%"
+          "rationale": "MACD=0.12, 20-50 slope=-0.173, Q-mom=-36.7%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": 0.2,
-          "confidence": 0.5,
-          "rationale": "ann.Sharpe=+0.41, win-rate=50%"
+          "score": 0.206,
+          "confidence": 0.503,
+          "rationale": "ann.Sharpe=+0.42, win-rate=50%"
         },
         {
           "name": "Bridgewater Risk",
@@ -5015,23 +5006,23 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": -0.649,
-          "confidence": 0.558,
-          "rationale": "z(20)=+1.29 (mean-revert), autocorr=+0.05"
+          "score": -0.688,
+          "confidence": 0.581,
+          "rationale": "z(20)=+1.41 (mean-revert), autocorr=+0.05"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": -0.424,
+          "score": -0.444,
           "confidence": 0.5,
-          "rationale": "RSI=71, MACD-hist=+0.12"
+          "rationale": "RSI=72, MACD-hist=+0.12"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.018,
+          "score": -0.005,
           "confidence": 0.45,
-          "rationale": "px/200d=0.85, drawdown-from-1y-high=-57% (proxy)"
+          "rationale": "px/200d=0.86, drawdown-from-1y-high=-57% (proxy)"
         },
         {
           "name": "D.E. Shaw Options",
@@ -5043,9 +5034,9 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": -0.052,
+          "score": -0.065,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+2.9%, value=+37.3%, quality=-0.76"
+          "rationale": "mom(12-1)=+2.1%, value=+36.7%, quality=-0.76"
         },
         {
           "name": "Citadel Securities MM",
@@ -5057,32 +5048,32 @@
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": 0.998,
+          "score": 0.997,
           "confidence": 0.9,
-          "rationale": "ann.alpha=+84.0%, beta=+1.16, beta-neutrality=0.42"
+          "rationale": "ann.alpha=+83.3%, beta=+1.16, beta-neutrality=0.42"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": 0.074,
+          "score": 0.076,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.75), coint-z=+1.20"
+          "rationale": "state=calm (p_stay=0.75), coint-z=+1.18"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
           "score": 0.543,
           "confidence": 0.4,
-          "rationale": "secular trend=-15%, structural drawdown=-57% (accumulate dips)"
+          "rationale": "secular trend=-14%, structural drawdown=-57% (accumulate dips)"
         }
       ]
     },
     {
       "symbol": "XLM/USD",
-      "price": 0.11,
-      "conviction": 0.418,
+      "price": 0.12,
+      "conviction": 0.422,
       "direction": "flat",
-      "composite": -0.164,
+      "composite": -0.155,
       "risk_multiplier": 0.207,
       "agents": [
         {
@@ -5090,14 +5081,14 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=0.00, 20-50 slope=-0.080, Q-mom=-34.8%"
+          "rationale": "MACD=0.00, 20-50 slope=-0.079, Q-mom=-33.8%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.277,
-          "confidence": 0.538,
-          "rationale": "ann.Sharpe=-0.57, win-rate=45%"
+          "score": -0.267,
+          "confidence": 0.533,
+          "rationale": "ann.Sharpe=-0.55, win-rate=45%"
         },
         {
           "name": "Bridgewater Risk",
@@ -5109,23 +5100,23 @@
         {
           "name": "Renaissance Patterns",
           "persona": "Mean-reversion",
-          "score": 0.611,
-          "confidence": 0.537,
-          "rationale": "z(20)=-1.18 (mean-revert), autocorr=+0.03"
+          "score": 0.424,
+          "confidence": 0.451,
+          "rationale": "z(20)=-0.75 (mean-revert), autocorr=+0.03"
         },
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": 0.36,
+          "score": 0.297,
           "confidence": 0.5,
-          "rationale": "RSI=46, MACD-hist=+0.00"
+          "rationale": "RSI=48, MACD-hist=+0.00"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.371,
+          "score": -0.357,
           "confidence": 0.45,
-          "rationale": "px/200d=0.67, drawdown-from-1y-high=-56% (proxy)"
+          "rationale": "px/200d=0.68, drawdown-from-1y-high=-55% (proxy)"
         },
         {
           "name": "D.E. Shaw Options",
@@ -5137,9 +5128,9 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": -0.04,
+          "score": -0.061,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+2.0%, value=+34.8%, quality=-0.67"
+          "rationale": "mom(12-1)=+0.5%, value=+33.8%, quality=-0.67"
         },
         {
           "name": "Citadel Securities MM",
@@ -5151,32 +5142,32 @@
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": -0.08,
-          "confidence": 0.56,
-          "rationale": "ann.alpha=-2.0%, beta=+0.79, beta-neutrality=0.60"
+          "score": -0.064,
+          "confidence": 0.548,
+          "rationale": "ann.alpha=-1.6%, beta=+0.79, beta-neutrality=0.60"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
-          "score": -0.091,
+          "score": -0.087,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.95), coint-z=-0.98"
+          "rationale": "state=calm (p_stay=0.95), coint-z=-0.95"
         },
         {
           "name": "Sovereign Wealth",
           "persona": "Secular macro / SAA",
-          "score": 0.466,
+          "score": 0.463,
           "confidence": 0.4,
-          "rationale": "secular trend=-33%, structural drawdown=-56% (accumulate dips)"
+          "rationale": "secular trend=-32%, structural drawdown=-55% (accumulate dips)"
         }
       ]
     },
     {
       "symbol": "ETC/USD",
       "price": 4.93,
-      "conviction": 0.379,
+      "conviction": 0.396,
       "direction": "flat",
-      "composite": -0.241,
+      "composite": -0.208,
       "risk_multiplier": 0.263,
       "agents": [
         {
@@ -5184,13 +5175,13 @@
           "persona": "Trend/Systematic",
           "score": -1.0,
           "confidence": 1.0,
-          "rationale": "MACD=0.09, 20-50 slope=-0.155, Q-mom=-35.9%"
+          "rationale": "MACD=0.09, 20-50 slope=-0.155, Q-mom=-36.1%"
         },
         {
           "name": "Two Sigma Backtest",
           "persona": "Statistical expectancy",
-          "score": -0.452,
-          "confidence": 0.626,
+          "score": -0.454,
+          "confidence": 0.627,
           "rationale": "ann.Sharpe=-0.98, win-rate=45%"
         },
         {
@@ -5210,14 +5201,14 @@
         {
           "name": "Goldman Technical",
           "persona": "Technical analysis",
-          "score": -0.071,
+          "score": -0.059,
           "confidence": 0.5,
-          "rationale": "RSI=60, MACD-hist=+0.09"
+          "rationale": "RSI=59, MACD-hist=+0.09"
         },
         {
           "name": "JPMorgan Fundamental",
           "persona": "Valuation proxy",
-          "score": -0.32,
+          "score": -0.321,
           "confidence": 0.45,
           "rationale": "px/200d=0.71, drawdown-from-1y-high=-51% (proxy)"
         },
@@ -5231,9 +5222,9 @@
         {
           "name": "AQR Factor",
           "persona": "Multi-factor",
-          "score": 0.078,
+          "score": 0.081,
           "confidence": 0.55,
-          "rationale": "mom(12-1)=+7.5%, value=+35.9%, quality=-0.53"
+          "rationale": "mom(12-1)=+7.8%, value=+36.1%, quality=-0.53"
         },
         {
           "name": "Citadel Securities MM",
@@ -5245,16 +5236,16 @@
         {
           "name": "Millennium Pod",
           "persona": "Residual alpha / beta-neutral",
-          "score": -0.257,
-          "confidence": 0.697,
-          "rationale": "ann.alpha=-6.6%, beta=+0.99, beta-neutrality=0.50"
+          "score": -0.319,
+          "confidence": 0.748,
+          "rationale": "ann.alpha=-8.3%, beta=+0.99, beta-neutrality=0.50"
         },
         {
           "name": "Renaissance Medallion",
           "persona": "Regime / cointegration",
           "score": -0.123,
           "confidence": 0.8,
-          "rationale": "state=calm (p_stay=0.79), coint-z=-0.03"
+          "rationale": "state=calm (p_stay=0.79), coint-z=-0.16"
         },
         {
           "name": "Sovereign Wealth",
@@ -5271,10 +5262,10 @@
     "used": true,
     "posture": "risk_off",
     "global_risk_multiplier": 0.5,
-    "commentary": "Broad risk-off posture is warranted: every symbol is flat with a negative composite, cross-asset regime is stress, conviction is low, and downside expected shortfall and volatility are elevated. No symbol has a robust constructive signal. Fragile signals include BCH, UNI, ADA, XLM, ETC, DOGE, XRP, and AVAX due to weak composites combined with high volatility and/or poor liquidity; UNI is especially fragile despite the strongest alpha because its volatility and liquidity profile are adverse. BTC and ETH are relatively more resilient but should still be sized conservatively. Adjustments are risk",
+    "commentary": "Broad risk-off overlay warranted: cross-asset regime is stressed across every symbol, composites are predominantly negative, and expected shortfalls are material. Keep exposure substantially reduced. ADA is especially fragile: its isolated long signal conflicts with zero volatility, liquidity, and tail-risk fields, indicating likely missing or unreliable inputs. BCH, UNI, AVAX, ETC, and DOGE are also fragile because of high volatility and weak liquidity; LINK's positive alpha is insufficient to offset its flat signal and poor liquidity.",
     "brain_model": "openai:gpt-5.6-luna",
     "counsellors": {
-      "openai": "{\"risk_summary\":\"Defensive, capital-preservation posture. All signals are flat with negative composites, the cross-asset regime is stressed, and 95% expected shortfalls are material (approximately -6.4% to -10.9%). Avoid adding broad crypto exposure or concentrating in higher-bet",
+      "openai": "{\"risk_summary\":\"Defensive posture is warranted: the cross-asset regime is stress, every asset is crypto and therefore exposed to common downside correlation, and all signals are flat or negative except ADA. Conviction adjustments: BTC/USD -0.04; ETH/USD -0.05; SOL/USD -0.05; LTC",
       "grok": "",
       "gemini": "",
       "nvidia": ""
@@ -5283,29 +5274,29 @@
       "provider": "openai",
       "requested_model": "gpt-4o",
       "resolved_model": "gpt-5.6-luna",
-      "latency_ms": 7008,
-      "input_tokens": 2596,
-      "output_tokens": 582,
-      "estimated_cost_usd": 0.006088,
+      "latency_ms": 7771,
+      "input_tokens": 2599,
+      "output_tokens": 727,
+      "estimated_cost_usd": 0.006961,
       "fallback_used": true,
       "schema_valid": true,
       "conviction_adjustment": {
-        "BTC/USD": -0.03,
-        "ETH/USD": -0.04,
-        "SOL/USD": -0.04,
-        "LTC/USD": -0.05,
+        "BTC/USD": -0.05,
+        "ETH/USD": -0.06,
+        "SOL/USD": -0.07,
+        "LTC/USD": -0.06,
         "XRP/USD": -0.08,
-        "DOGE/USD": -0.09,
-        "ADA/USD": -0.09,
-        "AVAX/USD": -0.08,
-        "LINK/USD": -0.03,
-        "BCH/USD": -0.12,
-        "UNI/USD": -0.09,
-        "XLM/USD": -0.1,
+        "DOGE/USD": -0.1,
+        "ADA/USD": -0.15,
+        "AVAX/USD": -0.1,
+        "LINK/USD": -0.04,
+        "BCH/USD": -0.13,
+        "UNI/USD": -0.1,
+        "XLM/USD": -0.09,
         "ETC/USD": -0.11
       },
       "risk_multiplier": 0.5,
-      "clamp_applied": true
+      "clamp_applied": false
     },
     "shadow_evaluation": {
       "mode": "shadow-only",
@@ -5332,7 +5323,7 @@
         {
           "provider": "neutral",
           "score": 30.13,
-          "observations": 91081,
+          "observations": 91120,
           "net_return": 0.0,
           "annualized_sharpe": 0.0,
           "max_drawdown": 0.0,
@@ -5351,16 +5342,16 @@
         {
           "provider": "consensus",
           "score": 0.0,
-          "observations": 91081,
-          "net_return": -0.37246121,
-          "annualized_sharpe": -0.2038,
+          "observations": 91120,
+          "net_return": -0.37671687,
+          "annualized_sharpe": -0.2067,
           "max_drawdown": 0.379331,
           "hit_rate": 0.129,
           "calibration_error": 0.4783,
           "average_turnover_cost_bps": 1.0,
-          "average_latency_ms": 4133.07,
+          "average_latency_ms": 4134.13,
           "schema_valid_rate": 1.0,
-          "fallback_rate": 0.3741,
+          "fallback_rate": 0.3743,
           "promotion_eligible": false,
           "blockers": [
             "shadow drawdown exceeds threshold",
@@ -5390,16 +5381,16 @@
         {
           "provider": "openai",
           "score": 0.0,
-          "observations": 34537,
-          "net_return": -0.35691183,
-          "annualized_sharpe": -0.3027,
+          "observations": 34576,
+          "net_return": -0.36127293,
+          "annualized_sharpe": -0.3071,
           "max_drawdown": 0.363422,
-          "hit_rate": 0.3102,
+          "hit_rate": 0.31,
           "calibration_error": 0.4718,
           "average_turnover_cost_bps": 1.0,
-          "average_latency_ms": 8923.14,
+          "average_latency_ms": 8920.53,
           "schema_valid_rate": 1.0,
-          "fallback_rate": 0.9864,
+          "fallback_rate": 0.9865,
           "promotion_eligible": false,
           "blockers": [
             "shadow drawdown exceeds threshold",
@@ -5449,14 +5440,14 @@
       ],
       "recommended_provider": null,
       "promotion_policy": "manual approval required; shadow evidence cannot arm live trading",
-      "observations": 313886,
+      "observations": 314042,
       "source": "/home/runner/work/SAHJONY-AI-TRADING/SAHJONY-AI-TRADING/data/ai_shadow_observations.jsonl",
       "leaders": {
         "today": {
           "provider": "openai",
-          "score": 0.0,
-          "sharpe": -3.1243,
-          "observations": 208
+          "score": 3.63,
+          "sharpe": -2.0468,
+          "observations": 247
         },
         "week": {
           "provider": "gemini",
@@ -5466,9 +5457,9 @@
         },
         "month": {
           "provider": "gemini",
-          "score": 26.8,
-          "sharpe": 0.2685,
-          "observations": 1222
+          "score": 26.66,
+          "sharpe": 0.2595,
+          "observations": 1209
         },
         "market_regime": {
           "provider": "gemini",
@@ -5487,10 +5478,10 @@
         "options": null
       },
       "pipeline": "autonomous-learning",
-      "last_cycle": 7782,
+      "last_cycle": 7785,
       "resolved_this_cycle": 52,
       "pending_symbols": 13,
-      "archive_record": "/home/runner/work/SAHJONY-AI-TRADING/SAHJONY-AI-TRADING/data/shadow/2026/December/001053.json"
+      "archive_record": "/home/runner/work/SAHJONY-AI-TRADING/SAHJONY-AI-TRADING/data/shadow/2026/December/001056.json"
     }
   },
   "positions": [],
@@ -5530,8 +5521,8 @@
   },
   "audit_chain": {
     "valid": true,
-    "entries": 26425,
-    "head": "740a5bd259ed94233740dde5a27688698f7788b91b6aa0d8fe9c9132f1ad8ada"
+    "entries": 26428,
+    "head": "10d8d69a8f40fb0e05dba14dfe6b91502c00e95e17df1d520dbd9b2a73d3f33f"
   },
   "institutional_health": {
     "score": 90,
@@ -5565,11 +5556,10 @@
   },
   "institutional_intelligence": {
     "version": "institutional-research-v1",
-    "as_of": "2026-12-24T03:26:49.461204+00:00",
+    "as_of": "2026-12-24T07:12:06.713880+00:00",
     "point_in_time": true,
     "execution_authority": false,
     "universe": [
-      "ADA/USD",
       "AVAX/USD",
       "BCH/USD",
       "BTC/USD",
@@ -5583,207 +5573,192 @@
       "XLM/USD",
       "XRP/USD"
     ],
-    "coverage": 1.0,
+    "coverage": 0.9230769230769231,
     "configured_symbols": 13,
-    "successful_symbols": 13,
-    "rejected_symbols": {},
+    "successful_symbols": 12,
+    "rejected_symbols": {
+      "ADA/USD": "invalid_or_short_history"
+    },
     "market": {
       "regime": "stress",
       "regime_probabilities": {
-        "risk_on": 0.059963,
-        "transition": 0.128758,
-        "stress": 0.81128
+        "risk_on": 0.063287,
+        "transition": 0.134523,
+        "stress": 0.80219
       },
-      "breadth_20d": 0.923077,
+      "breadth_20d": 0.916667,
       "breadth_50d": 0.0,
       "breadth_200d": 0.0,
-      "median_correlation_60d": 0.676455,
-      "correlation_pairs": 78,
+      "median_correlation_60d": 0.604659,
+      "correlation_pairs": 66,
       "minimum_pair_overlap": 60,
-      "cross_sectional_dispersion": 0.0846561,
-      "average_volatility": 0.553022,
-      "volatility_change": -0.037855,
-      "expected_shortfall_95": -0.08184607,
-      "stress_score": 1.055738,
+      "cross_sectional_dispersion": 0.08642621,
+      "average_volatility": 0.549788,
+      "volatility_change": -0.022858,
+      "expected_shortfall_95": -0.08095993,
+      "stress_score": 1.034544,
       "advisory_risk_multiplier": 0.5
     },
     "factors": {
-      "ADA/USD": {
-        "momentum_1m": -0.09299942,
-        "momentum_3m": -0.39869784,
-        "momentum_6m": -0.35938537,
-        "volatility": 0.59291016,
-        "volatility_change": -0.21567075,
-        "expected_shortfall_95": -0.09247966,
-        "max_drawdown": -0.58299328,
-        "amihud_illiquidity": 5.1444537,
-        "above_sma20": 1.0,
-        "above_sma50": 0.0,
-        "above_sma200": 0.0,
-        "momentum_rank": -0.333333,
-        "low_vol_rank": -0.5,
-        "liquidity_rank": 0.166667,
-        "composite_factor_score": -0.275
-      },
       "AVAX/USD": {
-        "momentum_1m": -0.06345382,
-        "momentum_3m": -0.36067551,
-        "momentum_6m": -0.2019165,
-        "volatility": 0.5830865,
-        "volatility_change": -0.35135758,
+        "momentum_1m": -0.06008032,
+        "momentum_3m": -0.35837263,
+        "momentum_6m": -0.19904175,
+        "volatility": 0.58309791,
+        "volatility_change": -0.35196659,
         "expected_shortfall_95": -0.09219197,
         "max_drawdown": -0.53926296,
         "amihud_illiquidity": 10.29698804,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": 0.5,
-        "low_vol_rank": -0.333333,
-        "liquidity_rank": -0.5,
-        "composite_factor_score": 0.091667
+        "momentum_rank": 0.454545,
+        "low_vol_rank": -0.454545,
+        "liquidity_rank": -0.454545,
+        "composite_factor_score": 0.045455
       },
       "BCH/USD": {
-        "momentum_1m": -0.11602877,
-        "momentum_3m": -0.33341826,
-        "momentum_6m": -0.17740849,
-        "volatility": 0.68001186,
-        "volatility_change": 0.06910732,
+        "momentum_1m": -0.11675274,
+        "momentum_3m": -0.33396419,
+        "momentum_6m": -0.17808219,
+        "volatility": 0.6800059,
+        "volatility_change": 0.06914806,
         "expected_shortfall_95": -0.10504589,
         "max_drawdown": -0.66139974,
-        "amihud_illiquidity": 23.63328444,
+        "amihud_illiquidity": 22.95270673,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": 0.666667,
-        "low_vol_rank": -0.833333,
-        "liquidity_rank": -0.833333,
-        "composite_factor_score": -0.175
+        "momentum_rank": 0.636364,
+        "low_vol_rank": -0.818182,
+        "liquidity_rank": -0.818182,
+        "composite_factor_score": -0.181818
       },
       "BTC/USD": {
-        "momentum_1m": -0.11059138,
-        "momentum_3m": -0.42164108,
-        "momentum_6m": -0.35584382,
-        "volatility": 0.39264393,
-        "volatility_change": 0.27954031,
+        "momentum_1m": -0.09848554,
+        "momentum_3m": -0.41376897,
+        "momentum_6m": -0.34707614,
+        "volatility": 0.39296815,
+        "volatility_change": 0.28274776,
         "expected_shortfall_95": -0.06444374,
         "max_drawdown": -0.50295605,
         "amihud_illiquidity": 1e-08,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": -0.833333,
+        "momentum_rank": -0.636364,
         "low_vol_rank": 1.0,
         "liquidity_rank": 1.0,
-        "composite_factor_score": 0.175
+        "composite_factor_score": 0.263636
       },
       "DOGE/USD": {
-        "momentum_1m": -0.11474355,
-        "momentum_3m": -0.36709356,
-        "momentum_6m": -0.38123364,
-        "volatility": 0.51880352,
-        "volatility_change": 0.10568451,
+        "momentum_1m": -0.11348029,
+        "momentum_3m": -0.3661904,
+        "momentum_6m": -0.38035066,
+        "volatility": 0.51881801,
+        "volatility_change": 0.10567134,
         "expected_shortfall_95": -0.07877553,
         "max_drawdown": -0.61844674,
         "amihud_illiquidity": 5.59678353,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": -0.666667,
-        "low_vol_rank": 0.166667,
-        "liquidity_rank": -0.0,
-        "composite_factor_score": -0.325
+        "momentum_rank": -0.818182,
+        "low_vol_rank": 0.090909,
+        "liquidity_rank": 0.090909,
+        "composite_factor_score": -0.390909
       },
       "ETC/USD": {
-        "momentum_1m": -0.07532322,
-        "momentum_3m": -0.35917413,
-        "momentum_6m": -0.29115197,
-        "volatility": 0.53280732,
-        "volatility_change": 0.00845978,
+        "momentum_1m": -0.07757167,
+        "momentum_3m": -0.36073237,
+        "momentum_6m": -0.29287561,
+        "volatility": 0.53280903,
+        "volatility_change": 0.00916016,
         "expected_shortfall_95": -0.07758534,
         "max_drawdown": -0.56722858,
-        "amihud_illiquidity": 280.86497285,
+        "amihud_illiquidity": 283.42617779,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": 0.166667,
-        "low_vol_rank": -0.166667,
+        "momentum_rank": 0.090909,
+        "low_vol_rank": -0.272727,
         "liquidity_rank": -1.0,
-        "composite_factor_score": -0.183333
+        "composite_factor_score": -0.254545
       },
       "ETH/USD": {
-        "momentum_1m": -0.05290139,
-        "momentum_3m": -0.35927104,
-        "momentum_6m": -0.34275948,
-        "volatility": 0.4652329,
-        "volatility_change": 0.21216417,
+        "momentum_1m": -0.04485016,
+        "momentum_3m": -0.35382424,
+        "momentum_6m": -0.33717231,
+        "volatility": 0.46539871,
+        "volatility_change": 0.21330261,
         "expected_shortfall_95": -0.07136719,
         "max_drawdown": -0.52128597,
-        "amihud_illiquidity": 8.3e-07,
+        "amihud_illiquidity": 8.7e-07,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": 0.0,
-        "low_vol_rank": 0.833333,
-        "liquidity_rank": 0.833333,
-        "composite_factor_score": 0.458333
+        "momentum_rank": -0.272727,
+        "low_vol_rank": 0.818182,
+        "liquidity_rank": 0.818182,
+        "composite_factor_score": 0.327273
       },
       "LINK/USD": {
-        "momentum_1m": -0.09789537,
-        "momentum_3m": -0.35162589,
-        "momentum_6m": -0.27520673,
-        "volatility": 0.52234916,
-        "volatility_change": -0.08156855,
+        "momentum_1m": -0.0963504,
+        "momentum_3m": -0.35051546,
+        "momentum_6m": -0.27396543,
+        "volatility": 0.52237259,
+        "volatility_change": -0.08112418,
         "expected_shortfall_95": -0.07268731,
         "max_drawdown": -0.55360269,
         "amihud_illiquidity": 5.86608878,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": 0.333333,
-        "low_vol_rank": -0.0,
-        "liquidity_rank": -0.166667,
-        "composite_factor_score": 0.15
+        "momentum_rank": 0.272727,
+        "low_vol_rank": -0.090909,
+        "liquidity_rank": -0.090909,
+        "composite_factor_score": 0.109091
       },
       "LTC/USD": {
-        "momentum_1m": 0.04779415,
-        "momentum_3m": -0.28474907,
-        "momentum_6m": -0.12038562,
-        "volatility": 0.47479115,
-        "volatility_change": -0.18939079,
+        "momentum_1m": 0.05642258,
+        "momentum_3m": -0.27885909,
+        "momentum_6m": -0.11314213,
+        "volatility": 0.47479824,
+        "volatility_change": -0.19398997,
         "expected_shortfall_95": -0.06991774,
         "max_drawdown": -0.55563588,
         "amihud_illiquidity": 0.00219437,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": 0.833333,
-        "low_vol_rank": 0.666667,
-        "liquidity_rank": 0.5,
-        "composite_factor_score": 0.658333
+        "momentum_rank": 0.818182,
+        "low_vol_rank": 0.636364,
+        "liquidity_rank": 0.454545,
+        "composite_factor_score": 0.627273
       },
       "SOL/USD": {
-        "momentum_1m": -0.1431122,
-        "momentum_3m": -0.43067499,
-        "momentum_6m": -0.3274793,
-        "volatility": 0.49589821,
-        "volatility_change": -0.01739511,
+        "momentum_1m": -0.13379597,
+        "momentum_3m": -0.42448519,
+        "momentum_6m": -0.32016754,
+        "volatility": 0.49597532,
+        "volatility_change": -0.01715578,
         "expected_shortfall_95": -0.07573172,
         "max_drawdown": -0.55631578,
         "amihud_illiquidity": 0.00010334,
         "above_sma20": 1.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": -0.5,
-        "low_vol_rank": 0.333333,
-        "liquidity_rank": 0.666667,
-        "composite_factor_score": -0.008333
+        "momentum_rank": -0.454545,
+        "low_vol_rank": 0.272727,
+        "liquidity_rank": 0.636364,
+        "composite_factor_score": -0.018182
       },
       "UNI/USD": {
-        "momentum_1m": -0.02947094,
-        "momentum_3m": -0.37296633,
-        "momentum_6m": 0.1670034,
-        "volatility": 0.7638499,
-        "volatility_change": -0.35088724,
+        "momentum_1m": -0.02058323,
+        "momentum_3m": -0.36722421,
+        "momentum_6m": 0.17769034,
+        "volatility": 0.76399685,
+        "volatility_change": -0.34976438,
         "expected_shortfall_95": -0.10918414,
         "max_drawdown": -0.63591335,
         "amihud_illiquidity": 13.0321496,
@@ -5792,32 +5767,32 @@
         "above_sma200": 0.0,
         "momentum_rank": 1.0,
         "low_vol_rank": -1.0,
-        "liquidity_rank": -0.666667,
-        "composite_factor_score": -0.016667
+        "liquidity_rank": -0.636364,
+        "composite_factor_score": -0.009091
       },
       "XLM/USD": {
-        "momentum_1m": -0.02014182,
-        "momentum_3m": -0.34786281,
-        "momentum_6m": -0.37078293,
-        "volatility": 0.67295741,
-        "volatility_change": 0.26998367,
+        "momentum_1m": -0.00548777,
+        "momentum_3m": -0.33810991,
+        "momentum_6m": -0.36137281,
+        "volatility": 0.67297403,
+        "volatility_change": 0.26639762,
         "expected_shortfall_95": -0.07975951,
         "max_drawdown": -0.60108054,
         "amihud_illiquidity": 6.99853745,
         "above_sma20": 0.0,
         "above_sma50": 0.0,
         "above_sma200": 0.0,
-        "momentum_rank": -0.166667,
-        "low_vol_rank": -0.666667,
-        "liquidity_rank": -0.333333,
-        "composite_factor_score": -0.358333
+        "momentum_rank": -0.090909,
+        "low_vol_rank": -0.636364,
+        "liquidity_rank": -0.272727,
+        "composite_factor_score": -0.3
       },
       "XRP/USD": {
-        "momentum_1m": -0.08721608,
-        "momentum_3m": -0.40733039,
-        "momentum_6m": -0.38864353,
-        "volatility": 0.49394338,
-        "volatility_change": -0.23078909,
+        "momentum_1m": -0.07452283,
+        "momentum_3m": -0.39908867,
+        "momentum_6m": -0.38014196,
+        "volatility": 0.49423979,
+        "volatility_change": -0.22671749,
         "expected_shortfall_95": -0.07482911,
         "max_drawdown": -0.53402319,
         "amihud_illiquidity": 0.52027383,
@@ -5825,9 +5800,9 @@
         "above_sma50": 0.0,
         "above_sma200": 0.0,
         "momentum_rank": -1.0,
-        "low_vol_rank": 0.5,
-        "liquidity_rank": 0.333333,
-        "composite_factor_score": -0.191667
+        "low_vol_rank": 0.454545,
+        "liquidity_rank": 0.272727,
+        "composite_factor_score": -0.218182
       }
     },
     "provenance": {
@@ -5837,112 +5812,104 @@
         "bar_timestamp"
       ],
       "method": "transparent_public_domain_estimators",
-      "latest_bar_timestamp": "2026-12-24T03:24:10+00:00",
-      "oldest_age_seconds": 12409.461,
+      "latest_bar_timestamp": "2026-12-24T07:09:40+00:00",
+      "oldest_age_seconds": 25926.714,
       "snapshots": {
         "BTC/USD": {
-          "bar_timestamp": "2026-12-24T03:23:40+00:00",
+          "bar_timestamp": "2026-12-24T07:09:20+00:00",
           "exchange_timestamp": null,
-          "feed_timestamp": 1798082620000,
-          "retrieved_at": "2026-12-24T03:25:21.556251+00:00",
-          "latency_ms": 101556.251,
-          "age_seconds": 189.461
+          "feed_timestamp": 1798096160000,
+          "retrieved_at": "2026-12-24T07:10:56.647777+00:00",
+          "latency_ms": 96647.777,
+          "age_seconds": 166.714
         },
         "ETH/USD": {
-          "bar_timestamp": "2026-12-24T03:23:50+00:00",
+          "bar_timestamp": "2026-12-24T07:08:50+00:00",
           "exchange_timestamp": null,
-          "feed_timestamp": 1798082630000,
-          "retrieved_at": "2026-12-24T03:25:22.040268+00:00",
-          "latency_ms": 92040.268,
-          "age_seconds": 179.461
+          "feed_timestamp": 1798096130000,
+          "retrieved_at": "2026-12-24T07:10:56.776549+00:00",
+          "latency_ms": 126776.549,
+          "age_seconds": 196.714
         },
         "SOL/USD": {
-          "bar_timestamp": "2026-12-24T03:24:10+00:00",
+          "bar_timestamp": "2026-12-24T07:09:30+00:00",
           "exchange_timestamp": null,
-          "feed_timestamp": 1798082650000,
-          "retrieved_at": "2026-12-24T03:25:22.353461+00:00",
-          "latency_ms": 72353.461,
-          "age_seconds": 159.461
+          "feed_timestamp": 1798096170000,
+          "retrieved_at": "2026-12-24T07:10:56.921472+00:00",
+          "latency_ms": 86921.472,
+          "age_seconds": 156.714
         },
         "LTC/USD": {
-          "bar_timestamp": "2026-12-24T03:23:50+00:00",
+          "bar_timestamp": "2026-12-24T07:09:40+00:00",
           "exchange_timestamp": null,
-          "feed_timestamp": 1798082630000,
-          "retrieved_at": "2026-12-24T03:25:22.703942+00:00",
-          "latency_ms": 92703.942,
-          "age_seconds": 179.461
+          "feed_timestamp": 1798096180000,
+          "retrieved_at": "2026-12-24T07:10:57.099236+00:00",
+          "latency_ms": 77099.236,
+          "age_seconds": 146.714
         },
         "XRP/USD": {
           "bar_timestamp": "2026-12-24T00:00:00+00:00",
           "exchange_timestamp": null,
           "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:23.318879+00:00",
-          "latency_ms": 12323318.879,
-          "age_seconds": 12409.461
+          "retrieved_at": "2026-12-24T07:10:57.263934+00:00",
+          "latency_ms": 25857263.934,
+          "age_seconds": 25926.714
         },
         "DOGE/USD": {
           "bar_timestamp": "2026-12-24T00:00:00+00:00",
           "exchange_timestamp": null,
           "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:23.789640+00:00",
-          "latency_ms": 12323789.64,
-          "age_seconds": 12409.461
-        },
-        "ADA/USD": {
-          "bar_timestamp": "2026-12-24T00:00:00+00:00",
-          "exchange_timestamp": null,
-          "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:24.214309+00:00",
-          "latency_ms": 12324214.309,
-          "age_seconds": 12409.461
+          "retrieved_at": "2026-12-24T07:10:57.506897+00:00",
+          "latency_ms": 25857506.897,
+          "age_seconds": 25926.714
         },
         "AVAX/USD": {
           "bar_timestamp": "2026-12-24T00:00:00+00:00",
           "exchange_timestamp": null,
           "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:24.659604+00:00",
-          "latency_ms": 12324659.604,
-          "age_seconds": 12409.461
+          "retrieved_at": "2026-12-24T07:10:57.913321+00:00",
+          "latency_ms": 25857913.321,
+          "age_seconds": 25926.714
         },
         "LINK/USD": {
           "bar_timestamp": "2026-12-24T00:00:00+00:00",
           "exchange_timestamp": null,
           "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:25.076160+00:00",
-          "latency_ms": 12325076.16,
-          "age_seconds": 12409.461
+          "retrieved_at": "2026-12-24T07:10:58.076843+00:00",
+          "latency_ms": 25858076.843,
+          "age_seconds": 25926.714
         },
         "BCH/USD": {
           "bar_timestamp": "2026-12-24T00:00:00+00:00",
           "exchange_timestamp": null,
           "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:25.542997+00:00",
-          "latency_ms": 12325542.997,
-          "age_seconds": 12409.461
+          "retrieved_at": "2026-12-24T07:10:58.320685+00:00",
+          "latency_ms": 25858320.685,
+          "age_seconds": 25926.714
         },
         "UNI/USD": {
           "bar_timestamp": "2026-12-24T00:00:00+00:00",
           "exchange_timestamp": null,
           "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:26.074024+00:00",
-          "latency_ms": 12326074.024,
-          "age_seconds": 12409.461
+          "retrieved_at": "2026-12-24T07:10:58.542016+00:00",
+          "latency_ms": 25858542.016,
+          "age_seconds": 25926.714
         },
         "XLM/USD": {
           "bar_timestamp": "2026-12-24T00:00:00+00:00",
           "exchange_timestamp": null,
           "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:26.498861+00:00",
-          "latency_ms": 12326498.861,
-          "age_seconds": 12409.461
+          "retrieved_at": "2026-12-24T07:10:58.801634+00:00",
+          "latency_ms": 25858801.634,
+          "age_seconds": 25926.714
         },
         "ETC/USD": {
           "bar_timestamp": "2026-12-24T00:00:00+00:00",
           "exchange_timestamp": null,
           "feed_timestamp": 1798070400,
-          "retrieved_at": "2026-12-24T03:25:26.949813+00:00",
-          "latency_ms": 12326949.813,
-          "age_seconds": 12409.461
+          "retrieved_at": "2026-12-24T07:10:59.015147+00:00",
+          "latency_ms": 25859015.147,
+          "age_seconds": 25926.714
         }
       },
       "future_data_used": false
@@ -6369,33 +6336,6 @@
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-21T20:31:56.962474+00:00",
-      "cycle": 7633,
-      "equity": 0.0,
-      "cash": 0.0,
-      "deployed": 0.0,
-      "realized_pnl": 0.0,
-      "premium": 0.0
-    },
-    {
-      "ts": "2026-12-21T20:42:24.885165+00:00",
-      "cycle": 7634,
-      "equity": 0.0,
-      "cash": 0.0,
-      "deployed": 0.0,
-      "realized_pnl": 0.0,
-      "premium": 0.0
-    },
-    {
-      "ts": "2026-12-21T20:53:00.550146+00:00",
-      "cycle": 7635,
-      "equity": 0.0,
-      "cash": 0.0,
-      "deployed": 0.0,
-      "realized_pnl": 0.0,
-      "premium": 0.0
-    },
     {
       "ts": "2026-12-21T21:03:12.239908+00:00",
       "cycle": 7636,
@@ -7718,6 +7658,33 @@
       "deployed": 0.0,
       "realized_pnl": 0.0,
       "premium": 0.0
+    },
+    {
+      "ts": "2026-12-24T06:54:52.929882+00:00",
+      "cycle": 7783,
+      "equity": 0.0,
+      "cash": 0.0,
+      "deployed": 0.0,
+      "realized_pnl": 0.0,
+      "premium": 0.0
+    },
+    {
+      "ts": "2026-12-24T07:02:21.275857+00:00",
+      "cycle": 7784,
+      "equity": 0.0,
+      "cash": 0.0,
+      "deployed": 0.0,
+      "realized_pnl": 0.0,
+      "premium": 0.0
+    },
+    {
+      "ts": "2026-12-24T07:12:32.980604+00:00",
+      "cycle": 7785,
+      "equity": 0.0,
+      "cash": 0.0,
+      "deployed": 0.0,
+      "realized_pnl": 0.0,
+      "premium": 0.0
     }
   ],
   "decisions": [
@@ -8439,74 +8406,74 @@
         {
           "symbol": "BTC/USD",
           "interval_m": 5,
-          "bars": 6878,
+          "bars": 6881,
           "usable": 0,
           "ticks_per_bar": 1.0,
           "single_tick_pct": 100.0,
-          "span_days": 138.93
+          "span_days": 139.09
         },
         {
           "symbol": "ETH/USD",
           "interval_m": 5,
-          "bars": 6878,
+          "bars": 6881,
           "usable": 0,
           "ticks_per_bar": 1.0,
           "single_tick_pct": 100.0,
-          "span_days": 138.93
+          "span_days": 139.09
         },
         {
           "symbol": "SOL/USD",
           "interval_m": 5,
-          "bars": 6878,
+          "bars": 6881,
           "usable": 0,
           "ticks_per_bar": 1.0,
           "single_tick_pct": 100.0,
-          "span_days": 138.93
+          "span_days": 139.09
         },
         {
           "symbol": "LTC/USD",
           "interval_m": 5,
-          "bars": 6876,
+          "bars": 6879,
           "usable": 0,
           "ticks_per_bar": 1.0,
           "single_tick_pct": 100.0,
-          "span_days": 138.93
+          "span_days": 139.09
         },
         {
           "symbol": "XRP/USD",
           "interval_m": 5,
-          "bars": 6875,
+          "bars": 6878,
           "usable": 0,
           "ticks_per_bar": 1.0,
           "single_tick_pct": 100.0,
-          "span_days": 138.93
+          "span_days": 139.09
         },
         {
           "symbol": "AVAX/USD",
           "interval_m": 5,
-          "bars": 6870,
+          "bars": 6873,
           "usable": 0,
           "ticks_per_bar": 1.0,
           "single_tick_pct": 100.0,
-          "span_days": 132.78
+          "span_days": 132.93
         },
         {
           "symbol": "LINK/USD",
           "interval_m": 5,
-          "bars": 6870,
+          "bars": 6873,
           "usable": 0,
           "ticks_per_bar": 1.0,
           "single_tick_pct": 100.0,
-          "span_days": 132.78
+          "span_days": 132.93
         },
         {
           "symbol": "UNI/USD",
           "interval_m": 5,
-          "bars": 6870,
+          "bars": 6873,
           "usable": 0,
           "ticks_per_bar": 1.0,
           "single_tick_pct": 100.0,
-          "span_days": 132.78
+          "span_days": 132.93
         }
       ]
     }
